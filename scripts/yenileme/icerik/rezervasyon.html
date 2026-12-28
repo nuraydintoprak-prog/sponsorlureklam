@@ -1,0 +1,77 @@
+<style>
+.rez{max-width:56rem}
+.rez fieldset{border:0;margin:0 0 2.5rem;min-width:0}
+.rez legend{font-size:clamp(1.3rem,2.4vw,1.65rem);font-weight:750;color:var(--navy);letter-spacing:-.02em;margin-bottom:.9rem;padding:0;line-height:1.25}
+.rez [hidden]{display:none!important}
+.sec{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.9rem}
+.sec label{position:relative;display:block;border:2px solid var(--gray-300);border-radius:var(--radius-lg);padding:1.1rem 1.2rem;cursor:pointer;background:#fff}
+.sec label:hover{border-color:var(--navy)}
+.sec input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer;margin:0}
+.sec label:has(:checked){border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy);background:var(--gray-50)}
+.sec label:has(:focus-visible){outline:3px solid var(--gold);outline-offset:2px}
+.sec b{display:block;color:var(--navy);font-size:1.1rem;line-height:1.3}
+.sec .ucret{display:block;font-size:1.65rem;font-weight:800;color:var(--navy);letter-spacing:-.02em;margin:.35rem 0 .1rem}
+.sec ul{list-style:none;margin:.7rem 0 0}
+.sec li{margin:0;padding:.35rem 0;border-top:1px solid var(--gray-200);font-size:.98rem;line-height:1.4}
+.gunler{display:grid;grid-template-columns:repeat(auto-fill,minmax(7.4rem,1fr));gap:.6rem}
+.gunler button{font:inherit;text-align:left;background:#fff;border:2px solid var(--gray-300);border-radius:var(--radius);padding:.7rem .75rem;cursor:pointer;color:var(--gray-700);line-height:1.3}
+.gunler button:hover:not(:disabled){border-color:var(--navy)}
+.gunler button[aria-pressed=true]{border-color:var(--navy);background:var(--navy);color:#fff}
+.gunler button[aria-pressed=true] .g{color:#fff}
+.gunler button:disabled{background:var(--gray-100);color:var(--gray-500);cursor:not-allowed}
+.gunler .g{display:block;font-size:1.2rem;font-weight:750;color:var(--navy)}
+.gunler button:disabled .g{color:var(--gray-500);text-decoration:line-through}
+.gunler .y{display:flex;gap:.25rem;margin:.45rem 0 .25rem}
+.gunler .y i{width:1.1rem;height:.45rem;border-radius:2px;border:1px solid var(--success)}
+.gunler .y i.d{background:var(--gray-500);border-color:var(--gray-500)}
+.gunler button[aria-pressed=true] .y i{border-color:var(--gold)}
+.gunler button[aria-pressed=true] .y i.d{background:#b9c6d6;border-color:#b9c6d6}
+.gunler .k{font-size:.93rem}
+.iki{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:0 1.25rem}
+.onay{display:flex;gap:.6rem;align-items:flex-start;margin-bottom:1.25rem}
+.onay input{width:1.25rem;height:1.25rem;flex-shrink:0;margin-top:.2rem}
+.telkutu{border:2px solid var(--navy);border-radius:var(--radius-lg);padding:1.5rem}
+.telkutu p:last-child{margin:0}
+#rezHata{color:var(--danger);font-weight:650;margin:0 0 1rem}
+#rezHata:empty{display:none}
+</style>
+<form id="rezForm" class="rez" data-api="https://anticlick.com.tr/api/rezervasyon" novalidate>
+<fieldset><legend>1. Web siteniz var mı?</legend>
+<div class="sec"><label><input type="radio" name="sitevar" value="var"><b>Evet, sitem var</b>Paket ve gün seçip yerinizi ayırın.</label><label><input type="radio" name="sitevar" value="yok"><b>Hayır, sitem yok</b>Önce ücretsiz konuşalım.</label></div>
+</fieldset>
+
+<div id="siteYok" class="telkutu" hidden><h2>Ön görüşme ücretsiz: 30 dakika, bizi arayabilirsiniz</h2><p>Siteniz yoksa paket almanız gerekmez. Arayın; işinizi dinleyelim, nasıl bir site ve reklam gerektiğini birlikte konuşalım.</p><p><a class="btn btn-primary btn-lg" href="tel:+905468445576">Hemen arayın: 0546 844 55 76</a></p><p>Hafta içi 09.00-18.00 arasında ulaşabilirsiniz.</p></div>
+
+<div id="siteVar" hidden>
+<fieldset><legend>2. Size uygun paketi seçin</legend>
+<div class="sec">
+<label><input type="radio" name="paket" value="kontrol"><b>Google Ads Hesap Kontrolü</b><span class="ucret">1.000 TL</span>Tek seferlik<ul><li>Hesap ve kampanya ayarlarına bakarız</li><li>Kelime ve dönüşüm takibini kontrol ederiz</li><li>Yapılacakları kısa bir listeyle yazarız</li></ul></label>
+<label><input type="radio" name="paket" value="takip3"><b>3 Günlük Yakın Takip</b><span class="ucret">1.500 TL</span>3 gün<ul><li>Hesap kontrolü dahildir</li><li>Tıkları ve aramaları 3 gün boyunca izleriz</li><li>Şüpheli tık ve boşa harcamayı raporlarız</li></ul></label>
+<label><input type="radio" name="paket" value="yonetim10"><b>10 Günlük Profesyonel Yönetim</b><span class="ucret">5.000 TL</span>10 gün<ul><li>Kelime, teklif ve bütçeyi biz ayarlarız</li><li>Şüpheli tıkları her gün takip ederiz</li><li>Sonunda sonuç raporu veririz</li></ul></label>
+</div><p style="margin:.9rem 0 0">Google'a ödediğiniz reklam bütçesi bu ücretlere dahil değildir.</p></fieldset>
+
+<fieldset><legend>3. Gününüzü seçin</legend>
+<p>Her gün 3 yerimiz var. Biri mevcut müşterilerimize ayrılır ve dolu görünür, ikisi rezervasyona açıktır.</p>
+<div id="gunler" class="gunler" role="group" aria-label="Gün seçimi"></div><p id="gunDurum" role="status">Takvim yükleniyor…</p></fieldset>
+
+<fieldset><legend>4. Bilgilerinizi yazın</legend>
+<div class="iki">
+<div class="form-group"><label for="rezAd">Ad soyad</label><input class="form-control" id="rezAd" name="ad" autocomplete="name" maxlength="80" required></div>
+<div class="form-group"><label for="rezTel">Telefon</label><input class="form-control" id="rezTel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="0532 123 45 67" required></div>
+<div class="form-group"><label for="rezMail">E-posta</label><input class="form-control" id="rezMail" name="eposta" type="email" autocomplete="email" maxlength="160" placeholder="adiniz@ornek.com" required></div>
+<div class="form-group"><label for="rezSite">Web siteniz</label><input class="form-control" id="rezSite" name="site" inputmode="url" autocapitalize="none" maxlength="160" placeholder="siteniz.com" required></div>
+</div>
+<div class="form-group"><label for="rezNot">Eklemek istedikleriniz (isteğe bağlı)</label><textarea class="form-control" id="rezNot" name="not" maxlength="1000" rows="3"></textarea></div>
+</fieldset>
+
+<fieldset><legend>5. Nasıl ödemek istersiniz?</legend>
+<div class="sec"><label><input type="radio" name="odeme" value="kart"><b>Kredi kartı</b>Ödeme bilgisi size ayrıca iletilir.</label><label><input type="radio" name="odeme" value="havale"><b>Havale / EFT</b>Hesap bilgisi size ayrıca iletilir.</label></div>
+<p style="margin:.9rem 0 0">Bu sayfada ödeme alınmaz ve kart bilginiz istenmez.</p></fieldset>
+
+<label class="onay"><input type="checkbox" id="rezOnay"><span>Bilgilerimin rezervasyon için kullanılmasını kabul ediyorum. Onay e-postasında ekibin ürünleri AntiClick ve Hüveyda'nın kısa tanıtımının da yer alacağını biliyorum.</span></label>
+<p id="rezHata" role="alert"></p>
+<button class="btn btn-primary btn-lg" id="rezGonder" type="submit">Rezervasyonu tamamla</button>
+</div>
+</form>
+<div id="rezTamam" class="telkutu rez" tabindex="-1" hidden><h2>Rezervasyonunuz alındı</h2><p id="rezTamamYazi"></p><p>Onay e-postası birkaç dakika içinde gelmezse gereksiz (spam) klasörüne bakın.</p></div>
+<noscript><p>Rezervasyon için bizi arayın: <a href="tel:+905468445576">0546 844 55 76</a></p></noscript>

@@ -180,7 +180,17 @@ d = "AntiClick nedir, Google Ads sahte tıklarını nasıl tespit eder, ücreti 
 yazi("/blog/anticlick-nedir.html", "anticlick", "anticlick", "AntiClick Nedir? Google Ads Sahte Tıklama Koruması", d, "AntiClick nedir, Google Ads'i sahte tıklardan nasıl korur?", "Aynı ekibin geliştirdiği yazılımı, yapabildikleri ve yapamadıklarıyla tanıtıyoruz.", [("Rehberler", "/blog.html"), ("AntiClick nedir?", "/blog/anticlick-nedir.html")], [makale("AntiClick nedir, Google Ads'i sahte tıklardan nasıl korur?", d, "/blog/anticlick-nedir.html", TODAY)], "article")
 d = "Hüveyda nedir? Sitenizin Google'da ve ChatGPT, Gemini gibi yapay zekâ yanıtlarında neden görünmediğini ücretsiz ölçen SEO ve GEO hizmetinin tanıtımı."
 yazi("/blog/huveyda-nedir.html", "huveyda", "huveyda", "Hüveyda Nedir? Yapay Zekâda Görünürlük Analizi", d, "Hüveyda nedir, sitenizi yapay zekâda nasıl görünür kılar?", "Google'da ve yapay zekâ yanıtlarında neden çıkmadığınızı ölçen hizmeti tanıtıyoruz.", [("Rehberler", "/blog.html"), ("Hüveyda nedir?", "/blog/huveyda-nedir.html")], [makale("Hüveyda nedir, sitenizi yapay zekâda nasıl görünür kılar?", d, "/blog/huveyda-nedir.html", TODAY)], "article")
-YENI = {"index.html", "hizmetler/google-ads.html", "hizmetler/sahte-tiklama-engelleme.html", "sponsorlu-reklam-nedir.html", "blog/anticlick-nedir.html", "blog/huveyda-nedir.html"}
+d = "Google Ads hesap kontrolü, 3 günlük takip ya da 10 günlük yönetim için gün seçin. Fiyatlar açık: 1.000 TL, 1.500 TL ve 5.000 TL. Ödeme sonradan."
+wr("rezervasyon.html", head("Google Ads Rezervasyonu: Paket ve Gün Seçin | Sponsorlu Reklam", d, "/rezervasyon.html", [{"@type": "Service", "name": "Google Ads kontrol, takip ve yönetim paketleri", "serviceType": "Google Ads yönetimi", "description": d, "url": SITE + "/rezervasyon.html", "areaServed": {"@type": "Country", "name": "Türkiye"}, "provider": ORG, "offers": [{"@type": "Offer", "name": n, "price": f, "priceCurrency": "TRY"} for n, f in (("Google Ads Hesap Kontrolü", "1000"), ("3 Günlük Yakın Takip", "1500"), ("10 Günlük Profesyonel Yönetim", "5000"))]}, crumbs([("Ana sayfa", "/"), ("Rezervasyon", "/rezervasyon.html")]), faq("rezervasyon")]) + "\n" + HEADER + """
+
+<main>
+<section class="page-hero"><div class="container"><div class="breadcrumb"><a href="/">Ana sayfa</a> / Rezervasyon</div><h1>Google Ads için gününüzü ayırın</h1><p>Paketinizi ve gününüzü seçin, sizi arayıp saati birlikte belirleyelim. Şimdi ödeme yapmazsınız.</p></div></section>
+<section class="section"><div class="container">
+""" + icerik("rezervasyon", "rezervasyon") + """
+</div></section>
+<section class="section section-alt"><div class="container"><div class="section-header"><h2>Sık sorulanlar</h2></div>
+""" + sss_html("rezervasyon") + "\n</div></section>\n</main>\n" + SON.replace('<script src="/js/site.js" defer></script>', '<script src="/js/site.js" defer></script>\n<script src="/js/rezervasyon-2.js" defer></script>'))
+YENI = {"rezervasyon.html", "index.html", "hizmetler/google-ads.html", "hizmetler/sahte-tiklama-engelleme.html", "sponsorlu-reklam-nedir.html", "blog/anticlick-nedir.html", "blog/huveyda-nedir.html"}
 
 # ---- 2) Eski sayfalar: ortak üst/alt bölüm, yazı tipi, yan alan, kısa yanıt
 BASLIK = {"blog/google-ads-hesabi-kurulumu.html": "Google Ads Hesabı Açma ve Kurulum: Adım Adım Rehber (2026)", "blog/youtube-reklamlari-nasil-verilir.html": "YouTube Reklam Verme: YouTube Reklamı Nasıl Verilir? (2026)", "blog/google-ads-sahte-tiklama-engelleme.html": "Sahte Tıklamaya Karşı 9 Adımlı Savunma Planı | Google Ads", "blog/google-ads-reklam-zamanlamasi.html": "Google Ads Reklam Zaman Planlaması: Gün ve Saat Ayarı"}
@@ -210,6 +220,10 @@ def temizle(f, s):
         i = s.index('<section class="section section-alt">'); s = s[:i] + blok + s[i:]
         s = s.replace("Bu sayfada uydurma logo duvarı yok. Kimsenin adını izinsiz kullanmıyoruz. Burada gördüğünüz her referans, bizimle gerçekten çalışmış ve sitesinin bağlantısını paylaşmamıza onay vermiş bir işletme.", "Bu sayfada uydurma logo duvarı yok. Burada gördüğünüz siteler, birlikte çalıştığımız ve şu an yayında olan siteler.")
         s = re.sub(r"<title>.*?</title>", f"<title>Referanslarımız: Çalıştığımız {n} Web Sitesi | Sponsorlu Reklam</title>", s, count=1, flags=re.S)
+    # Google Ads görüşmesi artık paketli: "ücretsiz görüşme" yalnız sitesi olmayanlar için geçerli.
+    if f.startswith(("blog/", "google-ads/")) and "remarketing" not in f or f in ("sss.html", "blog.html"):
+        s = re.sub(r"ücretsiz (bir )?(?:ön )?(görüşme)", lambda m: (m[1] or "") + m[2], s).replace("Ücretsiz ön görüşme için rezervasyon", "Görüşme için rezervasyon").replace("Ücretsiz görüşme", "Görüşme").replace("Hesabınızı ücretsiz denetlemek için görüşme rezervasyonu", "Hesabınızı denetletmek için rezervasyon")
+    if f == "iletisim.html": s = s.replace("ücretsiz görüşme rezervasyonu", "görüşme rezervasyonu").replace("Google Ads hizmetleri için ücretsiz görüşme talep edin", "Google Ads hizmetleri için bilgi alın").replace("ücretsiz görüşme talep edin", "bilgi alın").replace("talepleriniz veya ücretsiz görüşme için", "talepleriniz için").replace("Ücretsiz görüşme almak ister misiniz?", "Gününüzü ayırmak ister misiniz?").replace("15-30 dakikalık tanışma görüşmesini", "Google Ads kontrol ve takip paketleri için gününüzü")
     if f == "iletisim.html": s = s.replace(' style="grid-template-columns: 1fr 1.3fr; gap: 3rem;"', ' style="align-items:start"')
     return s
 def ortak(s):
@@ -267,7 +281,7 @@ for eski, yeni in Y.items():
 wr("scripts/yenileme/yonlendirmeler.csv", "".join(f"{SITE}/{re.sub('index.html$', '', k)},{SITE}{v},301\n" for k, v in Y.items()))
 
 # ---- 5) Site haritası, llms.txt, robots.txt
-sm = rd("sitemap.xml"); degisen = {"/", "/blog.html", "/referanslar.html"} | {"/" + y for y in YENI if y != "index.html"} | {f"/blog/{k}.html" for k in KISA}
+sm = rd("sitemap.xml"); degisen = {"/", "/blog.html", "/referanslar.html", "/rezervasyon.html"} | {"/" + y for y in YENI if y != "index.html"} | {f"/blog/{k}.html" for k in KISA}
 for y in sorted(degisen):
     u = SITE + y
     if f"<loc>{u}</loc>" in sm: sm = re.sub(rf"(<loc>{re.escape(u)}</loc>\s*<lastmod>)[^<]+", rf"\g<1>{TODAY}", sm)

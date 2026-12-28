@@ -3,25 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Online Rezervasyon | Ücretsiz Görüşme Talebi | Sponsorlu Reklam</title>
-<meta name="description" content="Web tasarım ve Google Ads için ücretsiz görüşme rezervasyonu alın. Hızlı, online ve sadece 1 dakika sürer. Aynı gün dönüş yapıyoruz.">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<title>Google Ads Rezervasyonu: Paket ve Gün Seçin | Sponsorlu Reklam</title>
+<meta name="description" content="Google Ads hesap kontrolü, 3 günlük takip ya da 10 günlük yönetim için gün seçin. Fiyatlar açık: 1.000 TL, 1.500 TL ve 5.000 TL. Ödeme sonradan.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#10213a">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<link rel="preload" as="font" type="font/woff2" href="/fonts/onest-latin.woff2" crossorigin>
 <link rel="canonical" href="https://sponsorlureklam.com.tr/rezervasyon.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Online Rezervasyon | Sponsorlu Reklam">
-<meta property="og:description" content="Ücretsiz görüşme için online randevu alın.">
+<meta property="og:title" content="Google Ads Rezervasyonu: Paket ve Gün Seçin | Sponsorlu Reklam">
+<meta property="og:description" content="Google Ads hesap kontrolü, 3 günlük takip ya da 10 günlük yönetim için gün seçin. Fiyatlar açık: 1.000 TL, 1.500 TL ve 5.000 TL. Ödeme sonradan.">
 <meta property="og:url" content="https://sponsorlureklam.com.tr/rezervasyon.html">
 <meta property="og:image" content="https://sponsorlureklam.com.tr/img/og-image.png">
 <meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Sponsorlu Reklam">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Online Rezervasyon | Sponsorlu Reklam">
-<meta name="twitter:description" content="Ücretsiz görüşme için online randevu.">
-<link rel="icon" type="image/svg+xml" href="img/logo.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="/img/logo.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/onest-latin.woff2" crossorigin>
 <style id="main-css">
 /* Sponsorlu Reklam — 2026 yenileme. Bu dosya kaynaktır; build-inline-css.js sayfalara gömer. */
 @font-face{font-family:'Onest';font-style:normal;font-weight:400 800;font-display:swap;src:url(/fonts/onest-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
@@ -307,178 +305,118 @@ textarea.form-control{resize:vertical;min-height:120px}
 .siteler a:hover span{color:var(--blue)}
 .say{font-weight:450;font-size:1rem;color:var(--gray-500);letter-spacing:0;margin-left:.35rem}
 </style>
-<style>
-  .day-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
-    gap: .85rem;
-    margin-top: 1.5rem;
-  }
-  .day-card {
-    background: var(--white);
-    border: 2px solid var(--gray-200);
-    border-radius: var(--radius);
-    padding: 1rem .85rem;
-    text-align: center;
-    cursor: pointer;
-    transition: all .2s ease;
-    position: relative;
-  }
-  .day-card:hover:not(.full):not(.disabled) {
-    border-color: var(--gold);
-    transform: translateY(-2px);
-    box-shadow: var(--shadow);
-  }
-  .day-card.selected {
-    border-color: var(--navy);
-    background: var(--navy);
-    color: var(--white);
-  }
-  .day-card.selected .day-name,
-  .day-card.selected .day-num,
-  .day-card.selected .day-month {
-    color: var(--white);
-  }
-  .day-card.selected .slots {
-    color: var(--gold);
-    background: rgba(201,169,97,.18);
-  }
-  .day-card.full {
-    background: var(--gray-100);
-    border-color: var(--gray-200);
-    cursor: not-allowed;
-    opacity: .55;
-  }
-  .day-card.full .slots {
-    color: var(--danger);
-  }
-  .day-name {
-    font-size: .78rem;
-    color: var(--gray-500);
-    text-transform: uppercase;
-    letter-spacing: .08em;
-    font-weight: 600;
-  }
-  .day-num {
-    font-family: "Onest", Georgia, serif;
-    font-size: 1.9rem;
-    font-weight: 700;
-    color: var(--navy);
-    line-height: 1;
-    margin: .25rem 0;
-  }
-  .day-month {
-    font-size: .82rem;
-    color: var(--gray-500);
-    margin-bottom: .5rem;
-  }
-  .slots {
-    font-size: .78rem;
-    font-weight: 600;
-    color: var(--success);
-    padding: .25rem .5rem;
-    background: rgba(22,163,74,.08);
-    border-radius: 12px;
-    display: inline-block;
-  }
-  .slots.warn { color: var(--gold-dark); background: rgba(201,169,97,.12); }
-  .slots.full-tag { color: var(--danger); background: rgba(220,38,38,.08); }
-
-  .reservation-form-wrap {
-    background: var(--white);
-    border: 2px solid var(--gold);
-    border-radius: var(--radius-lg);
-    padding: 2rem 1.85rem;
-    margin-top: 2rem;
-    box-shadow: var(--shadow-lg);
-    display: none;
-  }
-  .reservation-form-wrap.active { display: block; }
-  .selected-date-info {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    background: var(--gray-50);
-    padding: 1rem 1.25rem;
-    border-radius: var(--radius);
-    margin-bottom: 1.5rem;
-    border-left: 4px solid var(--gold);
-  }
-  .selected-date-info .date-big {
-    font-family: "Onest", Georgia, serif;
-    font-size: 1.6rem;
-    color: var(--navy);
-    font-weight: 700;
-    line-height: 1;
-  }
-  .selected-date-info .date-sub {
-    font-size: .9rem;
-    color: var(--gray-500);
-  }
-
-  .legend {
-    display: flex;
-    gap: 1.25rem;
-    flex-wrap: wrap;
-    margin-top: 1rem;
-    font-size: .85rem;
-    color: var(--gray-500);
-  }
-  .legend span {
-    display: inline-flex;
-    align-items: center;
-    gap: .35rem;
-  }
-  .legend i {
-    width: 12px; height: 12px;
-    border-radius: 3px;
-    display: inline-block;
-  }
-  .legend .ok { background: var(--success); }
-  .legend .warn { background: var(--gold); }
-  .legend .full { background: var(--danger); }
-
-  .free-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: .5rem;
-    background: var(--success);
-    color: var(--white);
-    padding: .5rem 1rem;
-    border-radius: 30px;
-    font-weight: 700;
-    font-size: .95rem;
-    margin-bottom: 1rem;
-  }
-</style>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Service",
+   "name": "Google Ads kontrol, takip ve yönetim paketleri",
+   "serviceType": "Google Ads yönetimi",
+   "description": "Google Ads hesap kontrolü, 3 günlük takip ya da 10 günlük yönetim için gün seçin. Fiyatlar açık: 1.000 TL, 1.500 TL ve 5.000 TL. Ödeme sonradan.",
+   "url": "https://sponsorlureklam.com.tr/rezervasyon.html",
+   "areaServed": {
+    "@type": "Country",
+    "name": "Türkiye"
+   },
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://sponsorlureklam.com.tr/#organization",
+    "name": "Sponsorlu Reklam",
+    "url": "https://sponsorlureklam.com.tr/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://sponsorlureklam.com.tr/img/logo.png",
+     "width": 512,
+     "height": 512
+    }
+   },
+   "offers": [
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Anasayfa", "item": "https://sponsorlureklam.com.tr/"},
-        {"@type": "ListItem", "position": 2, "name": "Online Rezervasyon", "item": "https://sponsorlureklam.com.tr/rezervasyon.html"}
-      ]
+     "@type": "Offer",
+     "name": "Google Ads Hesap Kontrolü",
+     "price": "1000",
+     "priceCurrency": "TRY"
     },
     {
-      "@type": "WebPage",
-      "url": "https://sponsorlureklam.com.tr/rezervasyon.html",
-      "name": "Online Görüşme Rezervasyonu — Sponsorlu Reklam",
-      "description": "Web tasarım ve Google Ads için 15 dakikalık ücretsiz online görüşme rezervasyonu. Hızlı form, aynı gün dönüş.",
-      "isPartOf": {"@type": "WebSite", "name": "Sponsorlu Reklam", "url": "https://sponsorlureklam.com.tr/"},
-      "potentialAction": {
-        "@type": "ReserveAction",
-        "target": "https://sponsorlureklam.com.tr/rezervasyon.html",
-        "name": "Ücretsiz Görüşme Rezervasyonu",
-        "result": {"@type": "Reservation", "name": "Görüşme rezervasyonu"}
-      }
+     "@type": "Offer",
+     "name": "3 Günlük Yakın Takip",
+     "price": "1500",
+     "priceCurrency": "TRY"
+    },
+    {
+     "@type": "Offer",
+     "name": "10 Günlük Profesyonel Yönetim",
+     "price": "5000",
+     "priceCurrency": "TRY"
     }
-  ]
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Ana sayfa",
+     "item": "https://sponsorlureklam.com.tr/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Rezervasyon",
+     "item": "https://sponsorlureklam.com.tr/rezervasyon.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Rezervasyon yaparken ödeme alıyor musunuz?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Formda yalnız ödeme şeklinizi seçersiniz. Kredi kartı ya da havale bilgisi size ayrıca iletilir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Görüşme saatini nasıl belirliyoruz?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Seçtiğiniz gün için sizi telefonla arar, saati birlikte netleştiririz."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Google Ads şifremi vermem gerekiyor mu?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Şifrenizi istemeyiz. Hesabınıza kullanıcı olarak eklenmemiz için size bir davet göndeririz."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Rezervasyonumu değiştirebilir miyim?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Evet. Onay e-postasını yanıtlayın ya da 0546 844 55 76 numarasını arayın."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Bilgilerim ne kadar saklanıyor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Rezervasyon kaydınız, seçtiğiniz günden yaklaşık 90 gün sonra takvimden silinir. Bilgilerinizi yalnız rezervasyonunuz için kullanırız. Silinmesini istediğinizde bize yazmanız yeterlidir."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://sponsorlureklam.com.tr/rezervasyon.html", "dateModified": "2026-10-31"}</script>
 </head>
 <body>
 
@@ -502,278 +440,91 @@ textarea.form-control{resize:vertical;min-height:120px}
   </div>
 </header>
 
-<section class="page-hero">
-  <div class="container">
-    <div class="breadcrumb"><a href="index.html">Anasayfa</a> / Online Rezervasyon</div>
-    <span class="free-badge">✓ Tamamen Ücretsiz Görüşme</span>
-    <h1>Online Görüşme Rezervasyonu</h1>
-    <p>Web tasarım veya Google Ads ihtiyacınızı konuşmak için ücretsiz bir görüşme rezervasyonu alın. Aşağıdan uygun bir gün seçin, bilgilerinizi bırakın — sizi arayıp gününüzü netleştirelim.</p>
-  </div>
-</section>
+<main>
+<section class="page-hero"><div class="container"><div class="breadcrumb"><a href="/">Ana sayfa</a> / Rezervasyon</div><h1>Google Ads için gününüzü ayırın</h1><p>Paketinizi ve gününüzü seçin, sizi arayıp saati birlikte belirleyelim. Şimdi ödeme yapmazsınız.</p></div></section>
+<section class="section"><div class="container">
+<style>
+.rez{max-width:56rem}
+.rez fieldset{border:0;margin:0 0 2.5rem;min-width:0}
+.rez legend{font-size:clamp(1.3rem,2.4vw,1.65rem);font-weight:750;color:var(--navy);letter-spacing:-.02em;margin-bottom:.9rem;padding:0;line-height:1.25}
+.rez [hidden]{display:none!important}
+.sec{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.9rem}
+.sec label{position:relative;display:block;border:2px solid var(--gray-300);border-radius:var(--radius-lg);padding:1.1rem 1.2rem;cursor:pointer;background:#fff}
+.sec label:hover{border-color:var(--navy)}
+.sec input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer;margin:0}
+.sec label:has(:checked){border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy);background:var(--gray-50)}
+.sec label:has(:focus-visible){outline:3px solid var(--gold);outline-offset:2px}
+.sec b{display:block;color:var(--navy);font-size:1.1rem;line-height:1.3}
+.sec .ucret{display:block;font-size:1.65rem;font-weight:800;color:var(--navy);letter-spacing:-.02em;margin:.35rem 0 .1rem}
+.sec ul{list-style:none;margin:.7rem 0 0}
+.sec li{margin:0;padding:.35rem 0;border-top:1px solid var(--gray-200);font-size:.98rem;line-height:1.4}
+.gunler{display:grid;grid-template-columns:repeat(auto-fill,minmax(7.4rem,1fr));gap:.6rem}
+.gunler button{font:inherit;text-align:left;background:#fff;border:2px solid var(--gray-300);border-radius:var(--radius);padding:.7rem .75rem;cursor:pointer;color:var(--gray-700);line-height:1.3}
+.gunler button:hover:not(:disabled){border-color:var(--navy)}
+.gunler button[aria-pressed=true]{border-color:var(--navy);background:var(--navy);color:#fff}
+.gunler button[aria-pressed=true] .g{color:#fff}
+.gunler button:disabled{background:var(--gray-100);color:var(--gray-500);cursor:not-allowed}
+.gunler .g{display:block;font-size:1.2rem;font-weight:750;color:var(--navy)}
+.gunler button:disabled .g{color:var(--gray-500);text-decoration:line-through}
+.gunler .y{display:flex;gap:.25rem;margin:.45rem 0 .25rem}
+.gunler .y i{width:1.1rem;height:.45rem;border-radius:2px;border:1px solid var(--success)}
+.gunler .y i.d{background:var(--gray-500);border-color:var(--gray-500)}
+.gunler button[aria-pressed=true] .y i{border-color:var(--gold)}
+.gunler button[aria-pressed=true] .y i.d{background:#b9c6d6;border-color:#b9c6d6}
+.gunler .k{font-size:.93rem}
+.iki{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:0 1.25rem}
+.onay{display:flex;gap:.6rem;align-items:flex-start;margin-bottom:1.25rem}
+.onay input{width:1.25rem;height:1.25rem;flex-shrink:0;margin-top:.2rem}
+.telkutu{border:2px solid var(--navy);border-radius:var(--radius-lg);padding:1.5rem}
+.telkutu p:last-child{margin:0}
+#rezHata{color:var(--danger);font-weight:650;margin:0 0 1rem}
+#rezHata:empty{display:none}
+</style>
+<form id="rezForm" class="rez" data-api="https://anticlick.com.tr/api/rezervasyon" novalidate>
+<fieldset><legend>1. Web siteniz var mı?</legend>
+<div class="sec"><label><input type="radio" name="sitevar" value="var"><b>Evet, sitem var</b>Paket ve gün seçip yerinizi ayırın.</label><label><input type="radio" name="sitevar" value="yok"><b>Hayır, sitem yok</b>Önce ücretsiz konuşalım.</label></div>
+</fieldset>
 
-<section class="section">
-  <div class="container" style="max-width:980px;">
+<div id="siteYok" class="telkutu" hidden><h2>Ön görüşme ücretsiz: 30 dakika, bizi arayabilirsiniz</h2><p>Siteniz yoksa paket almanız gerekmez. Arayın; işinizi dinleyelim, nasıl bir site ve reklam gerektiğini birlikte konuşalım.</p><p><a class="btn btn-primary btn-lg" href="tel:+905468445576">Hemen arayın: 0546 844 55 76</a></p><p>Hafta içi 09.00-18.00 arasında ulaşabilirsiniz.</p></div>
 
-    <div class="alert alert-info">
-      <strong>Bu görüşme ücretsizdir.</strong>
-      Tanışma görüşmesi için sizden hiçbir ücret talep etmiyoruz. Hizmet siparişi vermek veya panel kontrolü almak için <a href="paketler.html#siparis"><strong>paketler sayfası</strong></a> üzerinden ilerlemeniz gerekir.
-    </div>
+<div id="siteVar" hidden>
+<fieldset><legend>2. Size uygun paketi seçin</legend>
+<div class="sec">
+<label><input type="radio" name="paket" value="kontrol"><b>Google Ads Hesap Kontrolü</b><span class="ucret">1.000 TL</span>Tek seferlik<ul><li>Hesap ve kampanya ayarlarına bakarız</li><li>Kelime ve dönüşüm takibini kontrol ederiz</li><li>Yapılacakları kısa bir listeyle yazarız</li></ul></label>
+<label><input type="radio" name="paket" value="takip3"><b>3 Günlük Yakın Takip</b><span class="ucret">1.500 TL</span>3 gün<ul><li>Hesap kontrolü dahildir</li><li>Tıkları ve aramaları 3 gün boyunca izleriz</li><li>Şüpheli tık ve boşa harcamayı raporlarız</li></ul></label>
+<label><input type="radio" name="paket" value="yonetim10"><b>10 Günlük Profesyonel Yönetim</b><span class="ucret">5.000 TL</span>10 gün<ul><li>Kelime, teklif ve bütçeyi biz ayarlarız</li><li>Şüpheli tıkları her gün takip ederiz</li><li>Sonunda sonuç raporu veririz</li></ul></label>
+</div><p style="margin:.9rem 0 0">Google'a ödediğiniz reklam bütçesi bu ücretlere dahil değildir.</p></fieldset>
 
-    <div class="section-header" style="text-align:left;margin:1.5rem 0 1rem;max-width:none;">
-      <span class="eyebrow">1. Adım</span>
-      <h2 style="margin-bottom:.5rem;">Uygun Bir Gün Seçin</h2>
-      <p>Önümüzdeki 14 gün için kontenjan durumu aşağıda görünüyor. Yoğun günlerimizde son yerler hızlı tükeniyor.</p>
-    </div>
+<fieldset><legend>3. Gününüzü seçin</legend>
+<p>Her gün 3 yerimiz var. Biri mevcut müşterilerimize ayrılır ve dolu görünür, ikisi rezervasyona açıktır.</p>
+<div id="gunler" class="gunler" role="group" aria-label="Gün seçimi"></div><p id="gunDurum" role="status">Takvim yükleniyor…</p></fieldset>
 
-    <div class="legend">
-      <span><i class="ok"></i> Müsait</span>
-      <span><i class="warn"></i> Son yerler</span>
-      <span><i class="full"></i> Doldu</span>
-    </div>
+<fieldset><legend>4. Bilgilerinizi yazın</legend>
+<div class="iki">
+<div class="form-group"><label for="rezAd">Ad soyad</label><input class="form-control" id="rezAd" name="ad" autocomplete="name" maxlength="80" required></div>
+<div class="form-group"><label for="rezTel">Telefon</label><input class="form-control" id="rezTel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="0532 123 45 67" required></div>
+<div class="form-group"><label for="rezMail">E-posta</label><input class="form-control" id="rezMail" name="eposta" type="email" autocomplete="email" maxlength="160" placeholder="adiniz@ornek.com" required></div>
+<div class="form-group"><label for="rezSite">Web siteniz</label><input class="form-control" id="rezSite" name="site" inputmode="url" autocapitalize="none" maxlength="160" placeholder="siteniz.com" required></div>
+</div>
+<div class="form-group"><label for="rezNot">Eklemek istedikleriniz (isteğe bağlı)</label><textarea class="form-control" id="rezNot" name="not" maxlength="1000" rows="3"></textarea></div>
+</fieldset>
 
-    <div class="day-grid" id="dayGrid"></div>
+<fieldset><legend>5. Nasıl ödemek istersiniz?</legend>
+<div class="sec"><label><input type="radio" name="odeme" value="kart"><b>Kredi kartı</b>Ödeme bilgisi size ayrıca iletilir.</label><label><input type="radio" name="odeme" value="havale"><b>Havale / EFT</b>Hesap bilgisi size ayrıca iletilir.</label></div>
+<p style="margin:.9rem 0 0">Bu sayfada ödeme alınmaz ve kart bilginiz istenmez.</p></fieldset>
 
-    <div class="reservation-form-wrap" id="formWrap">
-      <div class="section-header" style="text-align:left;margin:0 0 1rem;max-width:none;">
-        <span class="eyebrow">2. Adım</span>
-        <h2 style="margin-bottom:.5rem;">Bilgilerinizi Bırakın</h2>
-      </div>
-
-      <div class="selected-date-info">
-        <div style="font-size:2rem;">📅</div>
-        <div>
-          <div class="date-big" id="selectedDateBig">—</div>
-          <div class="date-sub" id="selectedDateSub">Görüşme saatini sizi aradığımızda birlikte belirleyeceğiz</div>
-        </div>
-      </div>
-
-      <form id="rezForm">
-        <input type="hidden" id="rezDate" name="date">
-
-        <div class="form-group">
-          <label for="rezName">Ad Soyad <span style="color:var(--danger);">*</span></label>
-          <input type="text" id="rezName" name="name" class="form-control" required minlength="3" placeholder="Adınız ve soyadınız">
-        </div>
-
-        <div class="form-group">
-          <label for="rezPhone">Telefon <span style="color:var(--danger);">*</span></label>
-          <input type="tel" id="rezPhone" name="phone" class="form-control" required pattern="[0-9 ()+-]{10,20}" placeholder="05XX XXX XX XX">
-        </div>
-
-        <div class="form-group">
-          <label for="rezWebsite">Web Siteniz <span style="color:var(--danger);">*</span></label>
-          <input type="text" id="rezWebsite" name="website" class="form-control" required placeholder="ornek.com — sitesi olmayanlar 'yok' yazabilir">
-          <small style="color:var(--gray-500);font-size:.85rem;">Mevcut bir siteniz yoksa "yok" yazmanız yeterli, görüşmede konuşuruz.</small>
-        </div>
-
-        <div class="form-group">
-          <label for="rezMessage">Sorunlarınızı ve İsteklerinizi Yazınız <span style="color:var(--danger);">*</span></label>
-          <textarea id="rezMessage" name="message" class="form-control" rows="5" required placeholder="Mevcut durumunuzu, beklentilerinizi, sorularınızı ve özel isteklerinizi kısaca yazın..."></textarea>
-        </div>
-
-        <div class="form-group" style="display:flex;align-items:flex-start;gap:.5rem;">
-          <input type="checkbox" id="rezKvkk" required style="margin-top:.25rem;">
-          <label for="rezKvkk" style="font-weight:400;font-size:.88rem;color:var(--gray-500);">
-            KVKK kapsamında kişisel verilerimin görüşme amacıyla işlenmesini onaylıyorum.
-          </label>
-        </div>
-
-        <button type="submit" class="btn btn-primary btn-lg btn-block" id="rezSubmitBtn">WhatsApp ile Tamamla</button>
-        <p style="text-align:center;font-size:.85rem;color:var(--gray-500);margin-top:.85rem;margin-bottom:0;">
-          Rezervasyon sonrası sizi aynı gün arayıp görüşme saatini netleştireceğiz. Hiçbir ücret talep edilmez.<br>
-          Çalışma şartlarımızı önceden görmek için <a href="aylik-yonetim-sozlesmesi.html" style="color:var(--navy);text-decoration:underline;">Aylık Yönetim Sözleşmesi</a> sayfasını inceleyebilirsiniz.
-        </p>
-      </form>
-    </div>
-
-    <div class="alert alert-success" id="rezSuccess" style="display:none;margin-top:2rem;">
-      <strong>WhatsApp açıldı.</strong>
-      <span id="successText"></span>
-    </div>
-
-  </div>
-</section>
-
-<section class="section section-alt">
-  <div class="container">
-    <div class="section-header">
-      <span class="eyebrow">Görüşmede Ne Konuşuyoruz?</span>
-      <h2>15-30 Dakikada Şunları Konuşacağız</h2>
-    </div>
-    <div class="grid grid-3">
-      <div class="card">
-        <span class="tag tag-gold">01</span>
-        <h3 class="mt-3 h-sm">İşinizi Dinleyeceğiz</h3>
-        <p>Sektörünüz, hedef kitleniz, mevcut durumunuz ve büyüme planlarınız üzerine konuşacağız. Sorularımız net, vaktinizi almıyoruz.</p>
-      </div>
-      <div class="card">
-        <span class="tag tag-gold">02</span>
-        <h3 class="mt-3 h-sm">Mevcut Durumu Değerlendireceğiz</h3>
-        <p>Var olan web sitenize ve reklam çalışmalarınıza (varsa) bakacak, eksik veya iyileştirilebilir noktaları açıkça paylaşacağız.</p>
-      </div>
-      <div class="card">
-        <span class="tag tag-gold">03</span>
-        <h3 class="mt-3 h-sm">Yol Haritası Önereceğiz</h3>
-        <p>Size en uygun paketi, sıralamayı ve gerçekçi beklentileri anlatacağız. Görüşmeden bir teklif çıkar ya da çıkmayabilir — baskı yok.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="rez-rehber">
-  <div class="container narrow-read">
-    <h2>Ücretsiz Görüşmeden En İyi Şekilde Yararlanmak İçin Rehber</h2>
-    <p>Bir randevu almak kolay. Ama o 15-30 dakikayı gerçekten verimli geçirmek biraz hazırlık istiyor. Bu bölümü, görüşmeden önce birkaç dakikanızı ayırıp okumanız için yazdık. Amacımız, görüşmenin sonunda elinizde somut bir yol haritası olması. Genel tavsiyeler değil, sizin işinize özel, "şunu yaparsanız şu olur" diyebileceğimiz net öneriler. Bunun için sizi biraz tanımamız gerekiyor, siz de bizi tanımalısınız. Bu rehber, iki tarafın da hazırlıklı gelmesini sağlıyor.</p>
-
-    <figure class="viz">
-      <svg viewBox="0 0 720 240" role="img" xmlns="http://www.w3.org/2000/svg">
-        <title>Ücretsiz görüşmenin üç aşaması: önce, sırasında, sonra</title>
-        <g font-family="Onest, sans-serif" font-size="12">
-          <text x="20" y="26" font-size="15" font-weight="700" fill="#10213a">Görüşmenin üç aşaması</text>
-          <rect x="20" y="46" width="215" height="170" rx="12" fill="#f4ede0" stroke="#ffc233"/>
-          <text x="127" y="74" text-anchor="middle" fill="#10213a" font-weight="700" font-size="14">Önce (5 dk)</text>
-          <text x="40" y="104" fill="#10213a">• Site adresinizi hazırlayın</text>
-          <text x="40" y="126" fill="#10213a">• Reklam ekranına bakın</text>
-          <text x="40" y="148" fill="#10213a">• 3 rakip yazın</text>
-          <text x="40" y="170" fill="#10213a">• En sık 5 müşteri sorusu</text>
-          <text x="40" y="192" fill="#10213a">• Hedefinizi bir cümleyle</text>
-          <rect x="252" y="46" width="215" height="170" rx="12" fill="#10213a"/>
-          <text x="359" y="74" text-anchor="middle" fill="#fff" font-weight="700" font-size="14">Sırasında (15-30 dk)</text>
-          <text x="272" y="104" fill="#fff">• İşinizi dinliyoruz</text>
-          <text x="272" y="126" fill="#fff">• Sitenize birlikte bakıyoruz</text>
-          <text x="272" y="148" fill="#fff">• Sorunları adlandırıyoruz</text>
-          <text x="272" y="170" fill="#fff">• Yol haritası öneriyoruz</text>
-          <text x="272" y="192" fill="#fff">• Sorularınızı cevaplıyoruz</text>
-          <rect x="484" y="46" width="215" height="170" rx="12" fill="#dcfce7" stroke="#16a34a"/>
-          <text x="591" y="74" text-anchor="middle" fill="#14532d" font-weight="700" font-size="14">Sonra</text>
-          <text x="504" y="104" fill="#14532d">• Kısa özet mesajı</text>
-          <text x="504" y="126" fill="#14532d">• İsterseniz yazılı teklif</text>
-          <text x="504" y="148" fill="#14532d">• Düşünme süresi sizin</text>
-          <text x="504" y="170" fill="#14532d">• Baskı yok, takip yok</text>
-          <text x="504" y="192" fill="#14532d">• Karar sizin</text>
-        </g>
-      </svg>
-      <figcaption>Beş dakikalık bir hazırlık, yarım saatlik bir görüşmeyi çok daha verimli hale getiriyor.</figcaption>
-    </figure>
-
-    <h2>Görüşmeden Önce: Beş Dakikalık Hazırlık</h2>
-    <p>Görüşmeye hiçbir hazırlık yapmadan da gelebilirsiniz; gerisini konuşarak çıkarırız. Ama şu beş şeyi önceden düşünmeniz, görüşmenin ilk on dakikasını bilgi toplamaya değil, çözüm konuşmaya ayırmamızı sağlıyor:</p>
-    <ol>
-      <li><strong>Mevcut sitenizin adresi:</strong> Varsa formda belirtin. Görüşmeden önce sitenize bakıp ilk gözlemlerimizi not ediyoruz. Hızına, mobil görünümüne, Google'daki durumuna kabaca bakmış oluyoruz.</li>
-      <li><strong>Reklam durumunuz:</strong> Google Ads veriyorsanız, son ayın kabaca harcamasını ve kaç telefon ya da form aldığınızı not edin. Tam rakamlar gerekmiyor, yaklaşık bir fikir yeterli.</li>
-      <li><strong>Üç rakip:</strong> Sizin aklınıza gelen, müşterilerinizin sizi karşılaştırdığı üç işletmenin adı. Onların sitelerine ve reklamlarına bakmak, pazarınızı anlamamızı hızlandırıyor.</li>
-      <li><strong>En sık beş müşteri sorusu:</strong> Telefonda en çok ne soruluyor? Bu sorular, sitenizin iskeletini oluşturacak en değerli malzeme.</li>
-      <li><strong>Tek cümlelik hedef:</strong> "Daha çok telefon", "yeni bir ilçeye açılmak", "sahte tıklamadan kurtulmak", "ihracat için İngilizce site" gibi. Hedef netse, öneri de net oluyor.</li>
-    </ol>
-
-    <h2>Görüşme Sırasında: Neler Konuşuyoruz?</h2>
-    <p>Görüşme bir satış sunumu değil. Slaytlar, uzun şirket tanıtımları ya da baskıcı teklifler yok. Daha çok bir danışmanlık sohbeti gibi ilerliyor. Akış genelde şöyle:</p>
-    <h3>İlk Beş Dakika: Sizi Dinliyoruz</h3>
-    <p>İşinizi, müşterilerinizi, nasıl çalıştığınızı ve sizi en çok neyin yorduğunu sizin ağzınızdan dinliyoruz. Bu kısmı aceleye getirmiyoruz, çünkü bir sitenin ya da reklam kampanyasının dili, en iyi işi yapan kişinin cümlelerinden doğuyor.</p>
-    <h3>Sonraki On Dakika: Birlikte Bakıyoruz</h3>
-    <p>Varsa sitenizi ekran paylaşımıyla birlikte açıyoruz. Telefonda nasıl göründüğüne, ne kadar hızlı açıldığına, iletişim butonlarının nerede olduğuna, Google'da hangi aramalarda çıktığına bakıyoruz. Reklam veriyorsanız ve isterseniz, hesabınızın genel durumuna da göz atabiliyoruz. Bu aşamada gördüğümüz sorunları sade bir dille adlandırıyoruz.</p>
-    <h3>Son Dakikalar: Yol Haritası ve Sorularınız</h3>
-    <p>Gördüklerimize dayanarak size önerdiğimiz yolu anlatıyoruz: Önce ne yapılmalı, sonra ne, neyi bekletebilirsiniz. Bu yol bazen bizimle çalışmayı içeriyor, bazen içermiyor. Örneğin sadece birkaç ayarı düzeltmeniz yetiyorsa, bunu açıkça söylüyoruz. Ardından sizin sorularınıza geçiyoruz.</p>
-
-    <h2>Bize Sormanızı Önerdiğimiz Sorular</h2>
-    <p>İlk görüşmede sadece biz sizi değil, siz de bizi değerlendiriyorsunuz. Bir ajansla çalışmadan önce şu soruları sormanızı öneriyoruz. Bize de sorun, başka ajanslara da:</p>
-    <ul>
-      <li>Domain, hosting ve reklam hesabı kimin adına kayıtlı olacak?</li>
-      <li>Sonuçları nasıl ölçeceksiniz ve bana nasıl raporlayacaksınız?</li>
-      <li>Canlı referanslarınızı görebilir miyim?</li>
-      <li>İşi kim yapacak, ben kiminle iletişimde olacağım?</li>
-      <li>Çalışmayı bırakmak istersem ne olur?</li>
-      <li>Sahte tıklamaya karşı ne yapıyorsunuz?</li>
-    </ul>
-    <p>Bu soruların bizdeki cevaplarını <a href="sss.html">SSS sayfamızda</a> bulabilirsiniz, ama görüşmede yüz yüze sormanızı da isteriz. Cevapların kendisi kadar, nasıl cevap verildiği de çok şey anlatıyor. Ajans seçimiyle ilgili daha geniş bir rehber için <a href="blog/istanbul-web-tasarim-firmalari.html">ajans seçim rehberimize</a> göz atabilirsiniz.</p>
-
-    <h2>Görüşmeden Sonra: Ne Oluyor?</h2>
-    <p>Görüşme bittikten sonra size WhatsApp'tan kısa bir özet gönderiyoruz: Neler konuştuk, ne gördük, ne öneriyoruz. Bir teklif istediyseniz, kapsamı, takvimi ve fiyatı içeren yazılı teklifimizi iletiyoruz. Ondan sonrası tamamen sizin kararınız. Düşünmek için istediğiniz kadar zaman alabilirsiniz. Israrlı aramalar, "kampanya bugün bitiyor" baskıları ya da takip mesajı yağmuru yok. Hazır olduğunuzda bize yazmanız yeterli. Aylar sonra dönen müşterilerimiz de oluyor; onları da aynı ilgiyle karşılıyoruz.</p>
-    <p>Görüşmede verdiğimiz önerileri kendiniz uygulamak isterseniz, buna da memnuniyetle destek oluyoruz. Blogumuzdaki rehberler, birçok konuda adım adım yol gösteriyor. Bir işletme sahibinin bizim önerilerimizle kendi hesabını düzeltmesi bile bizim için güzel bir sonuç.</p>
-
-    <h2>Görüşmelerde En Sık Karşılaştığımız Altı Durum</h2>
-    <p>Yaptığımız ilk görüşmelerde bazı durumlar o kadar sık tekrar ediyor ki, artık birkaç dakika içinde tanıyabiliyoruz. Sizin durumunuz da bunlardan birine benzeyebilir. Her birinde genelde ne önerdiğimizi kısaca paylaşalım:</p>
-    <ol>
-      <li><strong>"Reklama para harcıyorum ama telefon çalmıyor."</strong> İlk baktığımız şey dönüşüm takibi ve reklamların hangi sayfaya gittiği. Çoğu zaman reklamlar anasayfaya gidiyor ve hiçbir şey ölçülmüyor. İlk önerimiz: Ölçümü kurmak ve her reklamı ilgili sayfaya yönlendirmek.</li>
-      <li><strong>"Sitemiz var ama Google'da çıkmıyoruz."</strong> Genelde sayfa başlıkları, içerik ve teknik altyapıda temel eksikler oluyor. Bazen site Google'a hiç tanıtılmamış oluyor. İlk önerimiz: Search Console kurulumu ve temel SEO düzeltmeleri.</li>
-      <li><strong>"Bütçemiz sabah bitiyor, rakip tıklıyor gibi."</strong> Saat, konum ve IP raporlarına bakıyoruz. İlk önerimiz: Konum ayarını daraltmak, saatleri düzenlemek ve kanıt toplamaya başlamak.</li>
-      <li><strong>"Sitemiz telefonda bozuk görünüyor."</strong> Eski altyapılarda çok yaygın. Bazen düzeltme mümkün, bazen yeniden yapmak daha mantıklı. İlk önerimiz: Mevcut altyapıyı değerlendirip iki seçeneğin maliyetini karşılaştırmak.</li>
-      <li><strong>"Hiç sitemiz yok, nereden başlamalıyız?"</strong> En temiz başlangıç. İlk önerimiz: Müşterilerinizin sorularından çıkan 5-10 sayfalık sağlam bir site ve Google İşletme Profili.</li>
-      <li><strong>"İhracat yapmak istiyoruz, yabancı müşteri nasıl buluruz?"</strong> Çok dilli bir site ve hedef ülkelerde reklam. İlk önerimiz: Önce hangi pazarların öncelikli olduğunu netleştirmek, sonra o dillerde içerik.</li>
-    </ol>
-
-    <h2>Temsilî Bir Görüşme Nasıl Geçer?</h2>
-    <p>Somut bir örnek verelim. Bir dişçi bize ulaşıyor: Kliniğin sitesi birkaç yıllık, reklam veriyor ama randevu talepleri az. Görüşmenin ilk dakikalarında kliniğin hangi tedavilere odaklandığını, hastaların çoğunun nereden geldiğini ve telefonda en çok ne sorduklarını dinliyoruz. Sonra siteyi birlikte açıyoruz: Telefonda randevu butonu sayfanın en altında kalmış, tedaviler tek bir sayfada sıkışmış. Reklam ekranına göz attığımızda, reklamların anasayfaya gittiğini ve dönüşüm ölçümünün olmadığını görüyoruz.</p>
-    <p>Görüşmenin sonunda önerimiz net: Önce ölçümü kurup reklamları tedavi sayfalarına yönlendirmek, sonra siteyi her tedaviye ayrı bir sayfa ayıracak şekilde yenilemek. Hekim hangi adımı bizimle, hangisini kendi ekibiyle yapacağına sonra karar veriyor. Görüşme 25 dakika sürüyor ve hekim, bizimle çalışmasa bile ne yapması gerektiğini biliyor.</p>
-
-    <h2>Neden Ücretsiz Görüşme Yapıyoruz?</h2>
-    <p>Bu soruyu bize soranlar oluyor. Cevabımız basit: Doğru müşteriyle çalışmak bizim için de önemli. Bir işletmeyi tanımadan teklif vermek, ya yanlış bir fiyat ya da yanlış bir çözüm demek. Kısa bir görüşme, iki tarafın da birbirini tanımasını ve birlikte çalışmanın mantıklı olup olmadığını görmesini sağlıyor. Ayrıca, bizimle çalışmasanız bile birkaç faydalı öneriyle ayrılmanızı istiyoruz. Bunun bir yatırım olduğunu düşünüyoruz: Bugün yardım ettiğimiz bir işletme, yarın bizi bir başkasına tavsiye edebilir.</p>
-
-    <h2>Sektörünüze Göre Hazırlık İpuçları</h2>
-    <p>Bazı sektörlerde görüşmeden önce düşünmeniz gereken ek konular var:</p>
-    <ul>
-      <li><strong>Yerel hizmetler (servis, usta, tamir):</strong> Hangi ilçelere hizmet veriyorsunuz? En çok hangi saatlerde arıyorlar? Acil işler ne kadarını oluşturuyor?</li>
-      <li><strong>Sağlık:</strong> Hangi tedaviler sizin için öncelikli? Şehir dışından hasta geliyor mu? Randevu süreciniz nasıl işliyor?</li>
-      <li><strong>Turizm:</strong> Misafirleriniz hangi ülkelerden geliyor? Sezonunuz ne zaman başlıyor? Rezervasyonların ne kadarı platformlardan, ne kadarı doğrudan?</li>
-      <li><strong>Üretim ve ihracat:</strong> Hangi pazarlara satıyorsunuz? Hangi dillerde içerik gerekiyor? Kataloglarınız ve belgeleriniz hazır mı?</li>
-      <li><strong>Profesyonel hizmetler:</strong> Öncelikli uzmanlık alanlarınız neler? Meslek kurallarınız tanıtım konusunda neleri sınırlıyor?</li>
-    </ul>
-
-    <h2>Görüşmeyi Beklerken Yapabileceğiniz Beş Hızlı İyileştirme</h2>
-    <p>Randevunuza birkaç gün varsa, bu sürede kendi başınıza yapabileceğiniz ve hemen fark yaratabilecek birkaç küçük adım var. Hiçbiri teknik bilgi gerektirmiyor:</p>
-    <ol>
-      <li><strong>Google İşletme Profilinizi kontrol edin:</strong> Adres, telefon, çalışma saatleri ve web sitesi bağlantısı doğru mu? Fotoğraflar güncel mi? Yanlış bir çalışma saati, kapalı olduğunuzu sanan müşteriler demek.</li>
-      <li><strong>Sitenizdeki telefon numarasını test edin:</strong> Telefonunuzdan sitenizi açın ve numaraya dokunun. Arama ekranı açılıyor mu? Açılmıyorsa, bu en hızlı düzeltilecek ve en çok müşteri kazandıracak sorun olabilir.</li>
-      <li><strong>Formunuzu deneyin:</strong> Kendi sitenizden kendinize bir form gönderin. Mesaj size ulaşıyor mu? Ulaşmıyorsa, bugüne kadar kaç talebin kaybolduğunu bilmek mümkün değil.</li>
-      <li><strong>Son yorumlara cevap verin:</strong> Google'daki yorumlarınıza, özellikle olumsuz olanlara, sakin ve çözüm odaklı birer cevap yazın. Yeni müşteriler bu cevapları okuyor.</li>
-      <li><strong>Kendi reklamınıza tıklamayı bırakın:</strong> Reklamınızın çıkıp çıkmadığını kontrol etmek için tıklamak, bütçenizden harcıyor. Kontrol için Google Ads'in reklam önizleme aracını kullanın.</li>
-    </ol>
-    <p>Bu beş adımı görüşmeden önce yaparsanız, görüşmede daha derin konulara odaklanabiliriz. Hatta bazen bu küçük adımlar bile, görüşme gününe kadar birkaç yeni telefon getiriyor. Basit görünen düzeltmeler, çoğu zaman en hızlı sonuç verenler oluyor.</p>
-
-    <h2>Görüşmede Sizden Öğrenmek İstediklerimiz</h2>
-    <p>Görüşmede size birkaç soru soracağız. Önceden bilmeniz, cevapları düşünmenizi kolaylaştırır. İşinizi nasıl tarif edersiniz, bir yabancıya tek cümlede anlatsanız ne dersiniz? Müşterileriniz sizi genelde nasıl buluyor: tavsiye, Google, harita, sosyal medya? Sizi rakiplerinizden ayıran tek bir şey söyleseniz ne olurdu? Bir müşteri kazandığınızda bu size ortalama ne kazandırıyor? Önümüzdeki altı ayda işinizde neyin değişmesini istiyorsunuz? Bu soruların doğru ya da yanlış cevabı yok. Ama cevaplar, sitenizin ve reklamlarınızın dilini, önceliklerini ve bütçesini belirleyen en önemli bilgiler.</p>
-
-    <h2>Görüşmede Neleri Vaat Etmiyoruz?</h2>
-    <p>Dürüst olmak adına, ilk görüşmede yapmadığımız birkaç şeyi de söyleyelim. "Bir haftada Google'da birinci sıra" gibi sıralama garantileri vermiyoruz, çünkü kimse veremez. Rakamsal sonuç garantisi vermiyoruz, çünkü sonuçlar sektöre, rekabete, bütçeye ve işletmenin kendi süreçlerine bağlı. Sitenizi ya da hesabınızı görmeden kesin fiyat vermiyoruz, çünkü kapsamı bilmeden verilen fiyat ya size ya bize haksızlık olur. Bunların yerine, gördüklerimize dayanarak gerçekçi bir değerlendirme ve net bir yol haritası sunuyoruz.</p>
-
-    <h2>Online Görüşme İçin Teknik Notlar</h2>
-    <p>Görüşmeleri çoğunlukla görüntülü görüşme ya da telefonla yapıyoruz. Görüntülü görüşme için ek bir program kurmanız gerekmeyebilir; size göndereceğimiz bağlantıyı telefonunuzdan ya da bilgisayarınızdan açmanız yeterli. Ekran paylaşımı yapacaksak bilgisayardan katılmanız daha rahat oluyor. Kamera açmak zorunlu değil; sesli görüşme de gayet yeterli. Bağlantı sorunu yaşanırsa, görüşmeye telefonla devam ediyoruz. Teknolojiyle aranız iyi değilse hiç endişelenmeyin; basit bir telefon görüşmesi de en az görüntülü görüşme kadar verimli geçiyor, sitenize ise biz kendi tarafımızdan bakıp size anlatıyoruz.</p>
-
-    <h2>Görüşmede Paylaştıklarınız ve Gizlilik</h2>
-    <p>Görüşmede işiniz hakkında hassas bilgiler paylaşabilirsiniz: Ciro, reklam harcaması, müşteri sayıları, rakiplerinizle ilgili düşünceleriniz. Bu bilgilerin hepsi aramızda kalıyor. Görüşmeyi kaydetmiyoruz; sadece size daha iyi bir öneri sunabilmek için kısa notlar alıyoruz. Bu notları başka bir müşteriyle, başka bir işletmeyle ya da herhangi bir üçüncü kişiyle paylaşmıyoruz. Aynı sektörde ve aynı şehirde sınırlı sayıda müşteriyle çalışmamızın bir sebebi de bu güveni koruyabilmek.</p>
-
-    <h2>Randevu Değişikliği ve İptal</h2>
-    <p>Planlarınız değişebilir, bu çok normal. Randevunuza katılamayacaksanız WhatsApp'tan haber vermeniz yeterli; birlikte yeni bir zaman belirliyoruz. Hiçbir iptal ya da erteleme ücreti yok, bir açıklama yapmanız da gerekmiyor. Biz de benzer bir durum yaşarsak, size önceden haber verip yeni bir zaman öneriyoruz.</p>
-
-    <h2>Sık Sorulan Sorular</h2>
-    <h3>Görüşme gerçekten ücretsiz mi?</h3>
-    <p>Evet. 15-30 dakikalık ilk görüşme tamamen ücretsiz ve sizi hiçbir şeye bağlamıyor. Görüşme sonunda teklif almak da ücretsiz.</p>
-    <h3>Görüşme öncesi bir şey göndermem gerekiyor mu?</h3>
-    <p>Zorunlu değil. Varsa sitenizin adresini formda belirtmeniz yeterli. Rakiplerinizin adlarını ve sık sorulan müşteri sorularını da paylaşırsanız, görüşme daha verimli geçer.</p>
-    <h3>Reklam hesabıma erişim vermem gerekiyor mu?</h3>
-    <p>İlk görüşmede hayır. İsterseniz ekran paylaşımıyla hesabınızın genel durumuna birlikte bakabiliriz. Detaylı bir inceleme isterseniz, sonrasında tek defalık kontrol hizmetimiz kapsamında okuma erişimi talep ediyoruz.</p>
-    <h3>Görüşmeye ortağım ya da çalışanım da katılabilir mi?</h3>
-    <p>Elbette. Karar verecek ya da işin içinde olan herkesin katılması, görüşmeyi daha verimli kılıyor. Özellikle telefonla müşteriyle konuşan çalışanınızın katılması, müşterilerinizin dilini anlamamıza çok yardımcı oluyor.</p>
-    <h3>Görüşmeden sonra mutlaka sizinle çalışmak zorunda mıyım?</h3>
-    <p>Hayır. Görüşme sizi hiçbir şeye bağlamıyor. Önerilerimizi alıp kendiniz uygulayabilir, başka ajanslarla karşılaştırabilir ya da bir süre düşünebilirsiniz. Karar tamamen sizin ve hiçbir baskı yapmıyoruz.</p>
-    <h3>Randevu saatini kaçırırsam ne olur?</h3>
-    <p>Hiçbir sorun yok. WhatsApp'tan yazın, birlikte yeni bir zaman belirleyelim. Biz de sizi randevu saatinde ulaşamazsak kısa bir mesajla hatırlatıyoruz.</p>
-    <h3>Aydın'daysam ofisinize gelebilir miyim?</h3>
-    <p>Evet. Formda yüz yüze görüşmek istediğinizi belirtirseniz, Efeler'deki ofisimizde sizi ağırlamak için uygun bir zaman belirliyoruz.</p>
-  </div>
-</section>
-<!-- /rez-rehber -->
-
-<section class="cta-strip">
-  <div class="container">
-    <h2>Hızlı Bir Soru mu Var?</h2>
-    <p>Rezervasyon almadan önce bir konuyu sormak istiyorsanız WhatsApp'tan yazabilirsiniz.</p>
-    <div class="hero-actions" style="justify-content:center;">
-      <a href="https://wa.me/905468445576" class="btn btn-primary btn-lg">WhatsApp ile Yazın</a>
-      <a href="sss.html" class="btn btn-outline btn-lg">SSS Sayfasını Görüntüle</a>
-    </div>
-  </div>
-</section>
+<label class="onay"><input type="checkbox" id="rezOnay"><span>Bilgilerimin rezervasyon için kullanılmasını kabul ediyorum. Onay e-postasında ekibin ürünleri AntiClick ve Hüveyda'nın kısa tanıtımının da yer alacağını biliyorum.</span></label>
+<p id="rezHata" role="alert"></p>
+<button class="btn btn-primary btn-lg" id="rezGonder" type="submit">Rezervasyonu tamamla</button>
+</div>
+</form>
+<div id="rezTamam" class="telkutu rez" tabindex="-1" hidden><h2>Rezervasyonunuz alındı</h2><p id="rezTamamYazi"></p><p>Onay e-postası birkaç dakika içinde gelmezse gereksiz (spam) klasörüne bakın.</p></div>
+<noscript><p>Rezervasyon için bizi arayın: <a href="tel:+905468445576">0546 844 55 76</a></p></noscript>
+</div></section>
+<section class="section section-alt"><div class="container"><div class="section-header"><h2>Sık sorulanlar</h2></div>
+<div class="sss"><details><summary>Rezervasyon yaparken ödeme alıyor musunuz?</summary><p>Hayır. Formda yalnız ödeme şeklinizi seçersiniz. Kredi kartı ya da havale bilgisi size ayrıca iletilir.</p></details><details><summary>Görüşme saatini nasıl belirliyoruz?</summary><p>Seçtiğiniz gün için sizi telefonla arar, saati birlikte netleştiririz.</p></details><details><summary>Google Ads şifremi vermem gerekiyor mu?</summary><p>Hayır. Şifrenizi istemeyiz. Hesabınıza kullanıcı olarak eklenmemiz için size bir davet göndeririz.</p></details><details><summary>Rezervasyonumu değiştirebilir miyim?</summary><p>Evet. Onay e-postasını yanıtlayın ya da 0546 844 55 76 numarasını arayın.</p></details><details><summary>Bilgilerim ne kadar saklanıyor?</summary><p>Rezervasyon kaydınız, seçtiğiniz günden yaklaşık 90 gün sonra takvimden silinir. Bilgilerinizi yalnız rezervasyonunuz için kullanırız. Silinmesini istediğinizde bize yazmanız yeterlidir.</p></details></div>
+</div></section>
+</main>
 
 <footer class="site-footer">
   <div class="container">
@@ -822,6 +573,6 @@ textarea.form-control{resize:vertical;min-height:120px}
 </a>
 
 <script src="/js/site.js" defer></script>
-<script src="js/rezervasyon.js" defer></script>
+<script src="/js/rezervasyon-2.js" defer></script>
 </body>
 </html>
