@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AntiClick Nedir? Google Ads Sahte Tıklama Koruması</title>
+<meta name="description" content="AntiClick nedir, Google Ads sahte tıklarını nasıl tespit eder, ücreti ne kadar? Nasıl kurulduğunu ve neyi yapamadığını açıkça anlattık.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#10213a">
+<link rel="canonical" href="https://sponsorlureklam.com.tr/blog/anticlick-nedir.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AntiClick Nedir? Google Ads Sahte Tıklama Koruması">
+<meta property="og:description" content="AntiClick nedir, Google Ads sahte tıklarını nasıl tespit eder, ücreti ne kadar? Nasıl kurulduğunu ve neyi yapamadığını açıkça anlattık.">
+<meta property="og:url" content="https://sponsorlureklam.com.tr/blog/anticlick-nedir.html">
+<meta property="og:image" content="https://sponsorlureklam.com.tr/img/og-image.png">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Sponsorlu Reklam">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/img/logo.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/onest-latin.woff2" crossorigin>
+<style id="main-css">
+/* Sponsorlu Reklam — 2026 yenileme. Bu dosya kaynaktır; build-inline-css.js sayfalara gömer. */
+@font-face{font-family:'Onest';font-style:normal;font-weight:400 800;font-display:swap;src:url(/fonts/onest-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Onest';font-style:normal;font-weight:400 800;font-display:swap;src:url(/fonts/onest-latin-ext.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+:root{
+  --navy:#10213a;--navy-dark:#0a1626;--navy-light:#1f3a5f;
+  --gold:#ffc233;--gold-dark:#8a5200;--blue:#1747c7;
+  --gray-50:#f4f6f9;--gray-100:#e9edf3;--gray-200:#d9e0e9;--gray-300:#bcc7d4;--gray-500:#56657a;--gray-700:#2f3e52;--gray-900:#10213a;
+  --white:#fff;--success:#0f7a55;--danger:#b9301d;
+  --shadow-sm:none;--shadow:0 10px 30px -18px rgba(16,33,58,.35);--shadow-lg:0 24px 48px -28px rgba(16,33,58,.45);
+  --radius:8px;--radius-lg:12px;--ease:cubic-bezier(.4,0,.2,1);--max:1180px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+body{font-family:Onest,"Segoe UI",system-ui,-apple-system,Arial,sans-serif;font-size:1.0625rem;line-height:1.65;color:var(--gray-700);background:var(--white);-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--blue);text-decoration:none}
+a:hover{color:var(--navy);text-decoration:underline}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px}
+h1,h2,h3,h4,h5,h6{font-family:inherit;color:var(--navy);line-height:1.18;font-weight:750;letter-spacing:-.022em;text-wrap:balance}
+h1{font-size:clamp(2rem,4.6vw,3.25rem);margin-bottom:1rem;line-height:1.08}
+h2{font-size:clamp(1.5rem,2.9vw,2.15rem);margin-bottom:.85rem}
+h3{font-size:1.25rem;margin-bottom:.6rem;letter-spacing:-.012em;line-height:1.3}
+h4{font-size:1.08rem;margin-bottom:.5rem;letter-spacing:-.01em;line-height:1.35}
+.h-md{font-size:1.25rem;margin-bottom:.6rem}
+.h-sm{font-size:1.08rem;margin-bottom:.5rem}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+p{margin-bottom:1rem}
+ul,ol{margin:0 0 1rem 1.25rem}
+li{margin-bottom:.4rem}
+.container{max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+
+/* Üst bölüm */
+.site-header{background:var(--white);border-bottom:1px solid var(--gray-200);position:sticky;top:0;z-index:100}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1.25rem;padding:.7rem 1.25rem;max-width:var(--max);margin:0 auto}
+.logo{display:flex;align-items:center;gap:.6rem;flex-shrink:0}
+.logo:hover{text-decoration:none}
+.logo-text{font-weight:800;color:var(--navy);font-size:1.12rem;line-height:1.1;letter-spacing:-.02em;white-space:nowrap}
+.logo-text small{display:block;font-size:.72rem;font-weight:500;color:var(--gray-500);letter-spacing:0;margin-top:3px}
+.nav{display:flex;align-items:center;gap:.1rem}
+.nav a{padding:.55rem .7rem;color:var(--gray-700);font-weight:550;font-size:.95rem;border-radius:6px;white-space:nowrap}
+.nav a:hover{color:var(--navy);background:var(--gray-50);text-decoration:none}
+.nav a.active{color:var(--navy);box-shadow:inset 0 -3px 0 var(--gold);border-radius:0}
+.nav .btn-cta{background:var(--navy);color:var(--white);margin-left:.5rem;padding:.6rem 1rem;border-radius:var(--radius);box-shadow:none}
+.nav .btn-cta:hover{background:var(--navy-light);color:var(--white)}
+.nav-toggle{display:none;background:none;border:0;padding:.6rem;cursor:pointer}
+.nav-toggle span{display:block;width:26px;height:3px;background:var(--navy);margin:5px 0}
+@media(max-width:1210px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;top:100%;left:0;right:0;background:var(--white);flex-direction:column;align-items:stretch;padding:.5rem 1rem 1rem;border-bottom:1px solid var(--gray-200);box-shadow:var(--shadow);display:none;max-height:calc(100vh - 70px);overflow:auto}
+  .nav.is-open{display:flex}
+  .nav a{padding:.9rem .25rem;border-bottom:1px solid var(--gray-100);font-size:1.05rem}
+  .nav a.active{box-shadow:none;font-weight:750}
+  .nav .btn-cta{margin:.8rem 0 0;text-align:center;border:0}
+}
+
+/* Giriş */
+.hero{background:var(--navy);color:var(--white);padding:clamp(2.75rem,6vw,5rem) 0}
+.hero h1{color:var(--white)}
+.hero .lead{font-size:1.18rem;max-width:36rem;margin-bottom:1.75rem;color:#d3dce8}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(2rem,5vw,4rem);align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr)}}
+.hero-bar{display:none}
+.page-hero{background:var(--gray-50);border-bottom:1px solid var(--gray-200);padding:clamp(1.75rem,4vw,3.25rem) 0}
+.page-hero h1{max-width:21em;font-size:clamp(1.85rem,4vw,2.85rem)}
+.page-hero p{max-width:44rem;font-size:1.12rem;color:var(--gray-700);margin:0}
+.breadcrumb{font-size:.9rem;color:var(--gray-500);margin-bottom:.9rem}
+.breadcrumb a{color:var(--gray-500);text-decoration:underline;text-underline-offset:3px}
+
+/* Arama sonucu + tıklama kaydı */
+.serp{background:var(--white);color:var(--gray-700);border-radius:var(--radius-lg);overflow:hidden;font-size:.95rem;margin:0}
+.serp-q{border-bottom:1px solid var(--gray-200);padding:.8rem 1.1rem;color:var(--navy);font-weight:550}
+.serp-ad{padding:1rem 1.1rem 1.05rem}
+.serp-ad .etiket{display:inline-block;background:var(--gold);color:var(--navy);font-weight:750;font-size:.8rem;padding:.1rem .5rem;border-radius:4px;margin-bottom:.4rem}
+.serp-ad strong{display:block;color:var(--blue);font-size:1.12rem;line-height:1.3;font-weight:650}
+.serp-ad span.a{color:var(--gray-500);font-size:.88rem}
+.kayit{width:100%;border-collapse:collapse;font-size:.9rem;font-variant-numeric:tabular-nums}
+.kayit caption{text-align:left;padding:.65rem 1.1rem;background:var(--gray-50);border-top:1px solid var(--gray-200);color:var(--navy);font-weight:650}
+.kayit td{padding:.5rem .4rem;border-top:1px solid var(--gray-100)}
+.kayit td:first-child{padding-left:1.1rem;color:var(--gray-500)}
+.kayit td:last-child{padding-right:1.1rem;text-align:right;font-weight:700;white-space:nowrap}
+.kotu{color:var(--danger)}.iyi{color:var(--success)}
+.serp figcaption{padding:.7rem 1.1rem;border-top:1px solid var(--gray-200);font-size:.84rem;color:var(--gray-500);line-height:1.45}
+
+/* Bölümler */
+.section{padding:clamp(2.75rem,6vw,5rem) 0}
+.section-alt{background:var(--gray-50)}
+.section-header{max-width:46rem;margin:0 0 2.25rem}
+.section-header .eyebrow{display:none}
+.section-header p{color:var(--gray-500);font-size:1.1rem;margin:0}
+
+/* Düğmeler */
+.btn{display:inline-block;padding:.85rem 1.35rem;border-radius:var(--radius);font:inherit;font-weight:700;font-size:1rem;border:2px solid transparent;cursor:pointer;text-align:center;line-height:1.2;transition:background .15s var(--ease)}
+.btn:hover{text-decoration:none}
+.btn-primary{background:var(--gold);color:var(--navy)}
+.btn-primary:hover{background:#ffd163;color:var(--navy)}
+.btn-outline{border-color:#6d83a1;color:var(--white)}
+.btn-outline:hover{border-color:var(--white);color:var(--white)}
+.btn-dark{background:var(--navy);color:var(--white)}
+.btn-dark:hover{background:var(--navy-light);color:var(--white)}
+.btn-ghost{background:transparent;color:var(--navy);border-color:var(--gray-300)}
+.btn-ghost:hover{border-color:var(--navy);color:var(--navy)}
+.btn-block{display:block;width:100%}
+.btn-lg{padding:1rem 1.5rem;font-size:1.05rem}
+
+/* Izgara ve kartlar */
+.grid{display:grid;gap:1.25rem}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.grid-3,.grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.grid-2,.grid-3,.grid-4{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--white);border:1px solid var(--gray-200);border-radius:var(--radius-lg);padding:1.5rem}
+a.card:hover{border-color:var(--navy);text-decoration:none}
+.card .icon{width:44px;height:44px;background:var(--gray-50);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;margin-bottom:1rem;color:var(--navy)}
+.card .icon svg{width:24px;height:24px}
+.card>:last-child{margin-bottom:0}
+
+/* Hizmet satırları */
+.hizmet{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(1.5rem,4vw,3.5rem);padding:2rem 0;border-top:2px solid var(--navy)}
+.hizmet+.hizmet{border-top:1px solid var(--gray-300)}
+.hizmet ul{list-style:none;margin:0}
+.hizmet li{padding:.6rem 0;border-bottom:1px solid var(--gray-200);margin:0}
+.hizmet li:last-child{border:0}
+@media(max-width:760px){.hizmet{grid-template-columns:minmax(0,1fr);gap:.75rem}}
+
+/* Fiyat */
+.price-card{background:var(--white);border:1px solid var(--gray-300);border-radius:var(--radius-lg);padding:1.75rem 1.5rem;display:flex;flex-direction:column;position:relative}
+.price-card.featured{border:2px solid var(--navy)}
+.price-card h3{margin-bottom:.35rem}
+.price-card .old-price{text-decoration:line-through;color:var(--gray-500)}
+.price-card .badge-discount{background:var(--danger);color:#fff;font-size:.78rem;font-weight:650;padding:2px 8px;border-radius:4px}
+.price-card .price{font-size:2rem;font-weight:800;color:var(--navy);margin:.35rem 0 .25rem;letter-spacing:-.02em}
+.price-card .price small{font-size:.92rem;font-weight:450;color:var(--gray-500);letter-spacing:0}
+.price-card .price-ask{display:flex;flex-direction:column;align-items:center;background:var(--gold);color:var(--navy);border-radius:var(--radius);padding:.75rem 1rem;font-size:1.3rem;text-align:center}
+.price-card .price-ask small{font-size:.85rem;color:var(--navy)}
+.price-card .price-ask:hover{background:#ffd163;text-decoration:none}
+.price-ask-inline{display:inline-block;background:var(--gold);color:var(--navy);padding:.35rem .9rem;border-radius:var(--radius);font-weight:700}
+.price-card .features{list-style:none;margin:1.25rem 0;padding:0;flex:1}
+.price-card .features li{padding:.55rem 0 .55rem 1.6rem;border-bottom:1px solid var(--gray-100);position:relative;font-size:1rem;margin:0}
+.price-card .features li::before{content:"✓";position:absolute;left:0;color:var(--success);font-weight:800}
+.price-card .features li.no{color:var(--gray-500)}
+.price-card .features li.no::before{content:"–";color:var(--gray-500)}
+.feature-list{list-style:none;margin:0 0 1rem;padding:0}
+.feature-list li{padding:.4rem 0 .4rem 1.6rem;position:relative;margin:0}
+.feature-list li::before{content:"✓";position:absolute;left:0;color:var(--success);font-weight:800}
+.two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3rem;align-items:center}
+@media(max-width:800px){.two-col{grid-template-columns:minmax(0,1fr);gap:2rem}}
+
+/* Büyük sayı satırı */
+.olgu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem;margin:0}
+.olgu div{border-left:3px solid var(--gold);padding-left:1rem}
+.olgu dt{font-size:clamp(1.6rem,3.2vw,2.3rem);font-weight:800;color:var(--navy);line-height:1.1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.olgu dd{font-size:.98rem;color:var(--gray-700);margin-top:.3rem;line-height:1.45}
+@media(max-width:800px){.olgu{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;padding:2rem 0}
+.stat .num{font-size:2.2rem;color:var(--navy);font-weight:800}
+.stat .label{color:var(--gray-500)}
+
+/* Adımlar */
+.adim{counter-reset:a;list-style:none;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem}
+.adim li{counter-increment:a;border-top:2px solid var(--navy);padding-top:1rem;margin:0}
+.adim li::before{content:counter(a) ". adım";display:block;font-weight:700;color:var(--gray-500);font-size:.95rem;margin-bottom:.35rem}
+.adim p{margin:0}
+@media(max-width:900px){.adim{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.adim{grid-template-columns:minmax(0,1fr)}}
+
+/* Çağrı */
+.cta-strip{background:var(--navy);color:var(--white);padding:clamp(2.5rem,5vw,4rem) 0}
+.cta-strip h2{color:var(--white);max-width:22em}
+.cta-strip p{color:#d3dce8;font-size:1.1rem;margin-bottom:1.5rem;max-width:40rem}
+.cta-strip .hero-actions{justify-content:flex-start!important}
+
+/* Formlar */
+.form-group{margin-bottom:1.1rem}
+.form-group label{display:block;font-weight:600;margin-bottom:.35rem;color:var(--navy);font-size:1rem}
+.form-control{width:100%;padding:.8rem .9rem;border:1.5px solid var(--gray-300);border-radius:var(--radius);font:inherit;font-size:1rem;background:#fff;color:var(--navy)}
+.form-control:focus{outline:3px solid var(--gold);outline-offset:0;border-color:var(--navy)}
+textarea.form-control{resize:vertical;min-height:120px}
+
+/* Tablolar */
+.table,.table-wrap table{width:100%;border-collapse:collapse;background:#fff;font-size:1rem}
+.table th,.table td,.table-wrap th,.table-wrap td{text-align:left;padding:.75rem .9rem;border-bottom:1px solid var(--gray-200);vertical-align:top}
+.table th,.table-wrap th{background:var(--navy);color:#fff;font-weight:650}
+.table-wrap{overflow-x:auto;margin:1.5rem 0;border:1px solid var(--gray-200);border-radius:var(--radius)}
+.table-wrap table:has(th:nth-child(3)){min-width:520px}
+.table-wrap tr:last-child td{border-bottom:0}
+
+/* Sorular */
+.faq-item{border-bottom:1px solid var(--gray-200)}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1.1rem 0;font:inherit;font-size:1.1rem;font-weight:650;color:var(--navy);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq-q::after{content:"+";font-size:1.5rem;color:var(--gray-500);flex-shrink:0}
+.faq-q.open::after{content:"−"}
+.faq-a{max-height:0;overflow:hidden}
+.faq-a.open{max-height:none;padding-bottom:1rem}
+.faq-a p{margin:0 0 .75rem;max-width:46rem}
+.sss{max-width:50rem}
+.sss details{border-bottom:1px solid var(--gray-300)}
+.sss summary{cursor:pointer;padding:1.05rem 2rem 1.05rem 0;font-weight:650;font-size:1.1rem;color:var(--navy);list-style:none;position:relative}
+.sss summary::-webkit-details-marker{display:none}
+.sss summary::after{content:"+";position:absolute;right:.25rem;top:.8rem;font-size:1.5rem;font-weight:400;color:var(--gray-500)}
+.sss details[open] summary::after{content:"−"}
+.sss details p{padding-bottom:1rem;margin:0}
+
+/* Yazı sayfası */
+.article-meta{color:var(--gray-500);font-size:.97rem;margin-bottom:1.5rem}
+.article-content>*:not(.yan){max-width:47rem}
+.article-content h2{margin-top:2.6rem}
+.article-content h3{margin-top:1.75rem}
+.article-content p,.article-content li{font-size:1.09rem;line-height:1.72}
+.article-content a:not(.btn){text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.article-content blockquote{border-left:4px solid var(--gold);padding:.25rem 0 .25rem 1.25rem;margin:1.5rem 0;color:var(--navy)}
+.kisa{border:2px solid var(--navy);border-radius:var(--radius-lg);padding:1.2rem 1.35rem;margin:0 0 2rem}
+.kisa strong.b{display:block;color:var(--navy);margin-bottom:.35rem;font-size:1.05rem}
+.kisa p{margin:0}
+.yan{float:right;width:17.5rem;position:sticky;top:6rem;border-top:3px solid var(--gold);padding-top:1rem;margin-left:2rem}
+.yan p,.article-content .yan p{font-size:1rem;line-height:1.55}
+.yan ul{list-style:none;margin:0 0 1.25rem}
+.yan li,.article-content .yan li{font-size:1rem;line-height:1.4;padding:.5rem 0;border-bottom:1px solid var(--gray-200);margin:0}
+.yan .baslik{font-weight:750;color:var(--navy);margin-bottom:.35rem;font-size:1.05rem}
+@media(max-width:1120px){.yan{display:none}}
+.kaynak{font-size:1rem;border-top:1px solid var(--gray-300);padding-top:1.25rem;margin-top:2.5rem}
+.icindekiler{background:var(--gray-50);border-radius:var(--radius-lg);padding:1.1rem 1.35rem;margin-bottom:2rem}
+.icindekiler ol{list-style:none;margin:.4rem 0 0}
+.icindekiler li{margin:.2rem 0}
+
+/* Alt bölüm */
+.site-footer{background:var(--navy-dark);color:#b9c6d6;padding:3.25rem 0 1.5rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr 1.2fr;gap:2rem;margin-bottom:2.25rem}
+@media(max-width:1000px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.footer-grid h3{color:#fff;font-size:1rem;margin-bottom:.8rem;letter-spacing:0}
+.footer-grid ul{list-style:none;margin:0}
+.footer-grid li{margin-bottom:.5rem;font-size:.98rem}
+.footer-grid a{color:#d3dce8}
+.footer-grid a:hover{color:var(--gold)}
+.footer-brand p{font-size:.98rem;margin-top:.85rem}
+.footer-brand .logo-text{color:#fff}
+.footer-brand .logo-text small{color:#b9c6d6}
+.footer-bottom{border-top:1px solid #24384f;padding-top:1.25rem;font-size:.92rem;color:#b9c6d6}
+.wa-float{position:fixed;bottom:20px;right:20px;width:56px;height:56px;background:#1da851;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;box-shadow:0 8px 22px -8px rgba(0,0,0,.5);z-index:99}
+.wa-float:hover{color:#fff}
+.wa-float svg{width:29px;height:29px}
+
+/* Küçük parçalar */
+.tag{display:inline-block;padding:.2rem .6rem;background:var(--gray-100);color:var(--gray-700);font-size:.88rem;border-radius:4px;font-weight:550}
+.tag-gold{background:#fff0c9;color:#5c3700}
+.tag-navy{background:var(--navy);color:#fff}
+.text-center{text-align:center}
+.mt-0{margin-top:0}.mb-0{margin-bottom:0}.mb-1{margin-bottom:.5rem}.mb-2{margin-bottom:1rem}.mb-3{margin-bottom:1.5rem}.mt-3{margin-top:1.5rem}.mt-4{margin-top:2rem}
+.lead{font-size:1.15rem}
+.alert{padding:1rem 1.25rem;border-radius:var(--radius);margin:1rem 0;border:1px solid}
+.alert-info{background:#eef3fd;border-color:#b9cbf3;color:#17305f}
+.alert-warn{background:#fff6dd;border-color:#eed48c;color:#5c3700}
+.alert-success{background:#e8f6f0;border-color:#a9d9c6;color:#0b4d37}
+.alert strong{display:block;margin-bottom:.25rem}
+.narrow-read{max-width:var(--max)}
+.narrow-read>*{max-width:47rem}
+.narrow-read h2{margin-top:2.5rem}
+.narrow-read h2:first-child{margin-top:0}
+.narrow-read h3{margin-top:1.75rem}
+.lead-in{font-size:1.14rem}
+.ref-feature{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.ref-feature-card{border:1px solid var(--gray-200);border-radius:var(--radius-lg);padding:1.75rem;background:#fff}
+.ref-figure{margin:0}
+.ref-feature .ref-figure{max-width:460px;margin:0 auto;width:100%}
+.ref-figure svg,.viz svg{width:100%;height:auto;display:block;overflow:visible}
+.ref-figure figcaption,.viz figcaption{font-size:.95rem;color:var(--gray-500);margin-top:.85rem}
+.ref-figure.wide{max-width:900px}
+.ref-faq h3{font-size:1.1rem}
+.viz{margin:2rem 0;padding:1.25rem;background:#fff;border:1px solid var(--gray-200);border-radius:var(--radius-lg)}
+.note-box{background:#fff6dd;border:1px solid #eed48c;padding:1.1rem 1.35rem;border-radius:var(--radius);margin:1.5rem 0}
+.note-box strong{color:var(--navy)}
+@media(max-width:860px){.ref-feature{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "AntiClick nedir, Google Ads'i sahte tıklardan nasıl korur?",
+   "description": "AntiClick nedir, Google Ads sahte tıklarını nasıl tespit eder, ücreti ne kadar? Nasıl kurulduğunu ve neyi yapamadığını açıkça anlattık.",
+   "image": "https://sponsorlureklam.com.tr/img/og-image.png",
+   "datePublished": "2026-12-28",
+   "dateModified": "2026-12-28",
+   "author": {
+    "@type": "Organization",
+    "@id": "https://sponsorlureklam.com.tr/#organization",
+    "name": "Sponsorlu Reklam",
+    "url": "https://sponsorlureklam.com.tr/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://sponsorlureklam.com.tr/img/logo.png",
+     "width": 512,
+     "height": 512
+    }
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://sponsorlureklam.com.tr/#organization",
+    "name": "Sponsorlu Reklam",
+    "url": "https://sponsorlureklam.com.tr/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://sponsorlureklam.com.tr/img/logo.png",
+     "width": 512,
+     "height": 512
+    }
+   },
+   "mainEntityOfPage": "https://sponsorlureklam.com.tr/blog/anticlick-nedir.html",
+   "inLanguage": "tr"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Ana sayfa",
+     "item": "https://sponsorlureklam.com.tr/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Rehberler",
+     "item": "https://sponsorlureklam.com.tr/blog.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AntiClick nedir?",
+     "item": "https://sponsorlureklam.com.tr/blog/anticlick-nedir.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "AntiClick ücretsiz mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "İlk 10 gün ücretsizdir ve kart istenmez. Sonrasında aylık 3.000 TL, 12 ay peşin ödemede ayda 1.800 TL'dir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "AntiClick hangi reklamlarda çalışır?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Asıl kullanım alanı Google Ads arama reklamlarıdır. Kod sitenize eklendiği için reklamdan gelen ziyareti site üzerinde değerlendirir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "AntiClick gerçek müşteriyi engeller mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yanlış engel ihtimali vardır. Panelde nedeni görür ve engeli kaldırabilirsiniz."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Google Ads hesabımı bağlamak zorunda mıyım?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Kayıt tutmak için şart değildir. Adreslerin Google Ads'te otomatik hariç tutulması için hesabı bağlamanız gerekir."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="/" class="logo" aria-label="Sponsorlu Reklam ana sayfa">
+      <img src="/img/logo.svg" alt="" width="38" height="38">
+      <span class="logo-text">Sponsorlu Reklam<small>Google Ads ajansı</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menüyü aç veya kapat"><span></span><span></span><span></span></button>
+    <nav class="nav" aria-label="Ana menü">
+      <a href="/hizmetler/google-ads.html">Google Ads yönetimi</a>
+      <a href="/hizmetler/sahte-tiklama-engelleme.html">Saldırı engelleme</a>
+      <a href="/hizmetler/web-tasarim.html">Web tasarım</a>
+      <a href="/paketler.html">Paketler</a>
+      <a href="/referanslar.html">Referanslar</a>
+      <a href="/blog.html">Rehberler</a>
+      <a href="/iletisim.html">İletişim</a>
+      <a href="tel:+905468445576" class="btn-cta">0546 844 55 76</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="page-hero"><div class="container"><div class="breadcrumb"><a href="/">Ana sayfa</a> / <a href="/blog.html">Rehberler</a> / AntiClick nedir?</div><h1>AntiClick nedir, Google Ads'i sahte tıklardan nasıl korur?</h1><p>Aynı ekibin geliştirdiği yazılımı, yapabildikleri ve yapamadıklarıyla tanıtıyoruz.</p></div></section>
+<section class="section"><div class="container article-content">
+<aside class="yan" aria-label="İlgili sayfalar"><p class="baslik">İlgili sayfalar</p><ul><li><a href="/hizmetler/sahte-tiklama-engelleme.html">Saldırı engelleme hizmeti</a></li><li><a href="/blog/sahte-tiklama-nasil-tespit-edilir.html">Sahte tıklama nasıl tespit edilir?</a></li><li><a href="/blog/google-ads-gecersiz-tiklama-itiraz.html">Geçersiz tıklamaya itiraz</a></li></ul><p class="baslik">Hesabınıza bakalım</p><p>Reklamınızdaki sorunu birlikte bulalım.</p><p><a class="btn btn-primary btn-block" href="https://wa.me/905468445576?text=Merhaba%2C%20Google%20Ads%20hesab%C4%B1m%20i%C3%A7in%20bilgi%20almak%20istiyorum.">WhatsApp'tan yazın</a></p></aside>
+<p class="article-meta">Hazırlayan: Sponsorlu Reklam ekibi · Güncelleme: 28 Aralık 2026</p>
+<div class="kisa"><strong class="b">Kısa yanıt</strong><p>AntiClick, Google Ads reklamlarına gelen sahte tıkları tespit edip tekrarını engellemeye çalışan bir yazılımdır. Siteye eklenen tek satır kod her reklam tıkını kaydeder, tekrar eden cihazı tanır ve uygun adresleri Google Ads'e hariç tutma olarak gönderir. Aylık ücreti 3.000 TL'dir, ilk 10 gün ücretsizdir.</p></div>
+<p><strong>Açık not:</strong> AntiClick bizim ekibin geliştirdiği bir üründür. Bu yazıyı tarafsız bir inceleme olarak değil, ne yaptığını ve ne yapamadığını anlatan bir tanıtım olarak okuyun.</p>
+<h2>1. AntiClick ne işe yarar?</h2>
+<h3>1.1. Çözdüğü sorun</h3>
+<p>Google geçersiz tıkları kendisi de ayıklar. Ama sitenize gelen kişinin ne yaptığını, telefonunuzun gerçekten çalıp çalmadığını bilemez. Günde birkaç kez, farklı adreslerden tıklayan bir rakip bu yüzden gözden kaçabilir. AntiClick bu boşluğa, yani tıktan sonraki kısma bakar.</p>
+<h3>1.2. Kimlere uygun?</h3>
+<p>Tıklaması pahalı ve bütçesi sınırlı yerel işlere: çilingir, oto kurtarma, nakliyat, halı yıkama, hurda alımı, tesisat, klinik. Günde birkaç tık alan ve tekrar eden ziyaretçi görmeyen bir hesapta buna gerek olmayabilir.</p>
+<h2>2. AntiClick nasıl çalışır?</h2>
+<h3>2.1. Reklam tıkını kaydeder</h3>
+<p>Reklamdan gelen her ziyarette tık kimliğini (GCLID), saati, internet adresini, operatörü ve cihaz bilgisini kaydeder. Ziyaretçinin sayfada ne kadar kaldığını, kaydırıp kaydırmadığını ve arama düğmesine basıp basmadığını da görür.</p>
+<h3>2.2. Tekrar edeni tanır</h3>
+<p>İnternet adresi değişse bile aynı cihazı tanımaya çalışır. Çok sayıda reklam tıkı, bot belirtisi, VPN kullanımı ya da engellendikten sonra yeni kimlikle dönme gibi işaretleri birlikte değerlendirir.</p>
+<h3>2.3. Google Ads'e bildirir</h3>
+<p>Hesabınızı bağladıysanız uygun adresleri hariç tutma listesine ekler. Analytics bağlantısı varsa sahte ziyaretçileri kitle olarak da ayırabilir. Bütün kararları panelde nedeniyle birlikte görürsünüz.</p>
+<h2>3. Kurulum nasıl yapılır?</h2>
+<h3>3.1. Dört adım</h3>
+<ol><li><a href="https://anticlick.com.tr/kayit" rel="noopener">AntiClick hesabı</a> açın.</li><li>Verilen tek satır kodu sitenize ekleyin.</li><li>Google Ads hesabınızı bağlayın.</li><li>İlk günlerde panelden kayıtları izleyin ve yanlış engel varsa kaldırın.</li></ol>
+<h3>3.2. Siteyi yavaşlatır mı?</h3>
+<p>Kod sayfanın açılmasını beklemeden çalışacak şekilde yazılmıştır. AntiClick sunucusuna ulaşılamazsa sayfa normal açılır.</p>
+<h2>4. AntiClick neyi yapamaz?</h2>
+<h3>4.1. İlk tıkın parasını geri getirmez</h3>
+<p>Yeni bir cihaz ancak siteye geldikten sonra tanınabilir. İlk tık Google tarafından geçerli sayılırsa ücreti ödenir. Amaç, aynı kişinin beşinci ve onuncu tıkını azaltmaktır.</p>
+<h3>4.2. Hatasız değildir</h3>
+<p>Bir müşteri numarayı görüp sayfayı kaydırmadan arayabilir ve şüpheli görünebilir. Bu yüzden panelde engeli kaldırma seçeneği vardır. Kayıtları ara sıra kontrol etmenizi öneririz.</p>
+<h3>4.3. İade kararını vermez</h3>
+<p>Kayıtlar itiraz dosyanızı güçlendirir, ama iadeye Google karar verir. Süreç: <a href="google-ads-gecersiz-tiklama-itiraz.html">geçersiz tıklamaya itiraz</a>.</p>
+<h2>5. AntiClick ücreti</h2>
+<div class="table-wrap"><table><thead><tr><th>Ödeme</th><th>Aylık karşılığı (KDV dahil)</th><th>Toplam</th></tr></thead><tbody><tr><td>Aylık</td><td>3.000 TL</td><td>3.000 TL</td></tr><tr><td>6 ay peşin</td><td>2.400 TL</td><td>14.400 TL</td></tr><tr><td>12 ay peşin</td><td>1.800 TL</td><td>21.600 TL</td></tr></tbody></table></div>
+<p>Fiyatlar 28 Aralık 2026'da kontrol edildi. Bir site ve aylık 10.000 tıklamaya kadar koruma içerir; 10 günlük deneme için kart istenmez. Güncel fiyat: <a href="https://anticlick.com.tr/fiyatlandirma" rel="noopener">AntiClick fiyat sayfası</a>.</p>
+<h2>6. Yazılım mı, ajans desteği mi?</h2>
+<h3>6.1. Kendiniz kullanabilirsiniz</h3>
+<p>Google Ads hesabınızı kendiniz yönetiyorsanız AntiClick'i tek başına kurup panelden izleyebilirsiniz.</p>
+<h3>6.2. Bizimle birlikte kullanabilirsiniz</h3>
+<p>Saldırı yoğunsa ayarları, kanıt dosyasını ve itirazı biz hazırlarız. Ayrıntısı: <a href="../hizmetler/sahte-tiklama-engelleme.html">Google Ads saldırı engelleme hizmeti</a>.</p>
+<h2>Sık sorulan sorular</h2>
+<div class="sss"><details><summary>AntiClick ücretsiz mi?</summary><p>İlk 10 gün ücretsizdir ve kart istenmez. Sonrasında aylık 3.000 TL, 12 ay peşin ödemede ayda 1.800 TL'dir.</p></details><details><summary>AntiClick hangi reklamlarda çalışır?</summary><p>Asıl kullanım alanı Google Ads arama reklamlarıdır. Kod sitenize eklendiği için reklamdan gelen ziyareti site üzerinde değerlendirir.</p></details><details><summary>AntiClick gerçek müşteriyi engeller mi?</summary><p>Yanlış engel ihtimali vardır. Panelde nedeni görür ve engeli kaldırabilirsiniz.</p></details><details><summary>Google Ads hesabımı bağlamak zorunda mıyım?</summary><p>Kayıt tutmak için şart değildir. Adreslerin Google Ads'te otomatik hariç tutulması için hesabı bağlamanız gerekir.</p></details></div>
+</div></section>
+<section class="cta-strip"><div class="container"><h2>Hesabınıza birlikte bakalım</h2><p>Reklamınız yayında ama telefon çalmıyorsa yazın. Önce sorunun nerede olduğunu söyleyelim.</p><div class="hero-actions"><a class="btn btn-primary btn-lg" href="https://wa.me/905468445576?text=Merhaba%2C%20Google%20Ads%20hesab%C4%B1m%20i%C3%A7in%20bilgi%20almak%20istiyorum.">WhatsApp'tan yazın</a><a class="btn btn-outline btn-lg" href="tel:+905468445576">0546 844 55 76</a></div></div></section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><img src="/img/logo.svg" alt="" width="38" height="38"><span class="logo-text">Sponsorlu Reklam<small>Google Ads ajansı</small></span></div>
+        <p>Aydın merkezli, Türkiye geneline çalışan Google Ads yönetimi, saldırı engelleme ve web tasarım ajansı.</p>
+      </div>
+      <div><h3>Google Ads</h3><ul>
+        <li><a href="/hizmetler/google-ads.html">Google Ads yönetimi</a></li>
+        <li><a href="/google-reklam-verme.html">Google reklam verme</a></li>
+        <li><a href="/sponsorlu-reklam-nedir.html">Sponsorlu reklam nedir?</a></li>
+        <li><a href="/blog/google-ads-butcesi-ne-kadar-olmali.html">Reklam bütçesi hesabı</a></li>
+        <li><a href="/blog/google-ads-hesabi-kurulumu.html">Hesap açma</a></li>
+      </ul></div>
+      <div><h3>Saldırı engelleme</h3><ul>
+        <li><a href="/hizmetler/sahte-tiklama-engelleme.html">Saldırı engelleme hizmeti</a></li>
+        <li><a href="/blog/sahte-tiklama-nasil-tespit-edilir.html">Sahte tıklama tespiti</a></li>
+        <li><a href="/blog/google-ads-gecersiz-tiklama-itiraz.html">Geçersiz tıklama itirazı</a></li>
+        <li><a href="/blog/anticlick-nedir.html">AntiClick nedir?</a></li>
+        <li><a href="/blog/huveyda-nedir.html">Hüveyda nedir?</a></li>
+      </ul></div>
+      <div><h3>Kurumsal</h3><ul>
+        <li><a href="/hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="/hizmetler/web-tasarim.html">Web tasarım</a></li>
+        <li><a href="/paketler.html">Paketler</a></li>
+        <li><a href="/sss.html">Sık sorulan sorular</a></li>
+        <li><a href="/rezervasyon.html">Görüşme randevusu</a></li>
+        <li><a href="/aylik-yonetim-sozlesmesi.html">Yönetim sözleşmesi</a></li>
+      </ul></div>
+      <div><h3>İletişim</h3><ul>
+        <li><a href="tel:+905468445576">0546 844 55 76</a></li>
+        <li><a href="mailto:info@sponsorlureklam.com.tr">info@sponsorlureklam.com.tr</a></li>
+        <li>Mimar Sinan Mah. 2341 Sk. No:4, Efeler / Aydın</li>
+        <li>Pazartesi-Cuma 09.00-18.00</li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">© <span id="year">2026</span> Sponsorlu Reklam. Tüm hakları saklıdır.</div>
+  </div>
+</footer>
+
+<a href="https://wa.me/905468445576" class="wa-float" rel="noopener noreferrer" aria-label="WhatsApp ile iletişim">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.8.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.3c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+</a>
+
+<script src="/js/site.js" defer></script>
+</body>
+</html>

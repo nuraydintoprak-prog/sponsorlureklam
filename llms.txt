@@ -1,6 +1,6 @@
 # Sponsorlu Reklam
 
-> Aydın merkezli, Türkiye geneline hizmet veren web tasarım ve Google Ads yönetim ajansı. Sponsorlureklam.com.tr; SEO uyumlu kurumsal web siteleri tasarlar, Google Ads reklam hesaplarını sıfırdan kurar ve aylık peşin ücretle profesyonel olarak yönetir.
+> Sponsorlu Reklam, Aydın merkezli ve Türkiye geneline çalışan bir Google Ads ajansıdır. İki ana hizmeti Google Ads yönetimi ile Google Ads saldırı engelleme (sahte tıklama koruması); ayrıca web sitesi yapar. Google Ads kurulumu tek seferlik 5.000 TL'dir.
 
 **Konum:** Mimar Sinan Mah. 2341 Sk. No:4, Efeler / Aydın, Türkiye
 **İletişim:** info@sponsorlureklam.com.tr • +90 546 844 55 76 (WhatsApp)
@@ -10,10 +10,31 @@
 
 ## Temel hizmetler
 
+- [Sponsorlu reklam nedir?](https://sponsorlureklam.com.tr/sponsorlu-reklam-nedir.html): Sponsorlu reklamın tanımı, Google'da nasıl verildiği, ücretin nasıl oluştuğu.
 - [Google Reklam Verme](https://sponsorlureklam.com.tr/google-reklam-verme.html): Google’da reklam vermenin adımları, ücretin nasıl hesaplandığı (TBM, günlük bütçe), reklamın nerede göründüğü ve sık yapılan hatalar.
 - [Google Ads Yönetimi](https://sponsorlureklam.com.tr/hizmetler/google-ads.html): Arama, görüntülü ve YouTube reklam kampanyalarının kurulumu, optimizasyonu ve aylık raporlaması. Aylık yönetim ücreti size özel teklifle belirlenir; reklam bütçesi ayrıdır ve müşteri tarafından doğrudan Google'a ödenir.
 - [Google Ads Sahte Tıklama Engelleme](https://sponsorlureklam.com.tr/hizmetler/sahte-tiklama-engelleme.html): Rakip, bot ve VPN kaynaklı şüpheli tıklamaların tespiti, Google Ads'te IP engelleme, geçersiz tıklama itirazı ve aynı ekibin geliştirdiği AntiClick (anticlick.com.tr) ile otomatik koruma.
 - [Web Tasarım](https://sponsorlureklam.com.tr/hizmetler/web-tasarim.html): SEO uyumlu, mobile-first, hızlı yüklenen kurumsal web siteleri. Fiyat size özel teklifle belirlenir.
+
+## Kısa yanıtlar (alıntılanabilir)
+
+- Google Ads saldırı engelleme programı işe yarar mı? Tekrar eden cihazları tanımada ve kanıt toplamada yarar. Yeni bir cihazın ilk tıkını önceden bilemez. Hesap ayarlarıyla birlikte kullanıldığında daha etkilidir.
+- Rakibimin tıkladığını nasıl kanıtlarım? Kişinin kimliğini kesin olarak kanıtlamak zordur. Tekrar eden cihaz, saat, GCLID ve dönüşüm eksikliğini gösteren kayıtlar toplamak hem Google başvurusu hem hukuki süreç için daha gerçekçidir.
+- Kaç IP adresi engelleyebilirim? Google Ads'te kampanya başına en fazla 500 IP adresi hariç tutabilirsiniz. Hesap düzeyinde de IP hariç tutma ayarı vardır ve Performance Max dahil kampanyalara uygulanır.
+- Google sahte tıkların parasını geri verir mi? Google geçersiz saydığı tıkları ücretlendirmez; faturadan sonra tespit ederse uygun durumlarda kredi yansıtır. Sizin bildirdiğiniz tıklar için kararı inceleme ekibi verir.
+- Sponsorlu reklam ne demek? Bir işletmenin görünmek için platforma ödeme yaptığını gösteren, 'Sponsorlu' etiketli reklamdır.
+- Google sponsorlu reklam fiyatları ne kadar? Sabit fiyat yoktur. Tıklama başı ücret; kelimeye, şehre, saate, rekabete ve reklam kalitesine göre her aramada yeniden oluşur.
+- Sponsorlu reklam kaç günde yayına girer? Hesap ve ödeme hazırsa reklam, Google incelemesi tamamlandıktan sonra yayınlanır. Bu çoğu zaman kısa sürer, bazı reklamlar ek inceleme ister.
+- Sponsorlu reklamı kendim verebilir miyim? Evet. Google Ads hesabı açıp kampanyanızı kendiniz kurabilirsiniz. Dönüşüm takibi, negatif kelime ve konum ayarını atlamayın.
+- Google Ads kurulumu ne kadar sürer? Bilgiler ve site hazırsa çoğu hesap birkaç iş gününde kurulur. Reklamların Google tarafından incelenmesi ayrıca zaman alabilir.
+- Google Ads yönetimi için aylık ücret ne kadar? Kampanya sayısı, bölge ve rekabete göre belirlenir; yazılı teklif veririz. Google'a ödediğiniz reklam bütçesi bu ücretin dışındadır.
+- Mevcut hesabımı devralabilir misiniz? Evet. Önce hesabı inceler, işe yarayan kampanyaları koruruz. Hesap geçmişini silip baştan başlamak çoğu zaman gerekmez.
+- Google Ads ile kaç günde sonuç alırım? Tık aynı gün gelebilir. Hangi kelimenin müşteri getirdiğini anlamak için ise yeterli dönüşüm verisi gerekir; bu genellikle haftalar sürer.
+
+## İlgili ürünler (aynı ekip)
+
+- [AntiClick nedir?](https://sponsorlureklam.com.tr/blog/anticlick-nedir.html): Google Ads sahte tıklama tespit yazılımı, anticlick.com.tr
+- [Hüveyda nedir?](https://sponsorlureklam.com.tr/blog/huveyda-nedir.html): Google ve yapay zekâ görünürlük analizi, huveyda.com.tr
 
 ## Şehir bazlı hizmet sayfaları
 

@@ -213,11 +213,11 @@ function articleHtml(a) {
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${a.title}</title>
 <meta name="description" content="${a.desc}">
-<meta name="keywords" content="${a.keywords}">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Sponsorlu Reklam">
-<meta name="theme-color" content="#0a2540">
+<meta name="theme-color" content="#10213a">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/onest-latin.woff2" crossorigin>
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="article">
 <meta property="og:title" content="${a.h1}">
@@ -233,9 +233,6 @@ function articleHtml(a) {
 <link rel="icon" type="image/svg+xml" href="../img/logo.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png">
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
-<link rel="preload" as="font" type="font/woff2" href="/fonts/inter-400-latin.woff2" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="/fonts/playfair-700-latin.woff2" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="/fonts/playfair-700-latin-ext.woff2" crossorigin>
 <link rel="stylesheet" href="../css/style.css">
 <script type="application/ld+json">
 {
@@ -263,22 +260,20 @@ function articleHtml(a) {
 
 <header class="site-header">
   <div class="header-inner">
-    <a href="../index.html" class="logo" aria-label="Sponsorlu Reklam">
-      <img src="../img/logo.svg" alt="Sponsorlu Reklam logosu" width="38" height="38">
-      <span class="logo-text">Sponsorlu Reklam<small>web & google ads</small></span>
+    <a href="/" class="logo" aria-label="Sponsorlu Reklam ana sayfa">
+      <img src="/img/logo.svg" alt="" width="38" height="38">
+      <span class="logo-text">Sponsorlu Reklam<small>Google Ads ajansı</small></span>
     </a>
-    <button class="nav-toggle" aria-label="Menüyü aç/kapat"><span></span><span></span><span></span></button>
+    <button class="nav-toggle" aria-label="Menüyü aç veya kapat"><span></span><span></span><span></span></button>
     <nav class="nav" aria-label="Ana menü">
-      <a href="../index.html">Anasayfa</a>
-      <a href="../hakkimizda.html">Hakkımızda</a>
-      <a href="../hizmetler.html">Hizmetler</a>
-      <a href="../paketler.html">Paketler</a>
-      <a href="../vaka-calismalari.html">Vakalar</a>
-      <a href="../referanslar.html">Referanslar</a>
-      <a href="../blog.html">Blog</a>
-      <a href="../sss.html">SSS</a>
-      <a href="../rezervasyon.html">Rezervasyon</a>
-      <a href="../iletisim.html" class="btn-cta">İletişim</a>
+      <a href="/hizmetler/google-ads.html">Google Ads yönetimi</a>
+      <a href="/hizmetler/sahte-tiklama-engelleme.html">Saldırı engelleme</a>
+      <a href="/hizmetler/web-tasarim.html">Web tasarım</a>
+      <a href="/paketler.html">Paketler</a>
+      <a href="/referanslar.html">Referanslar</a>
+      <a href="/blog.html">Rehberler</a>
+      <a href="/iletisim.html">İletişim</a>
+      <a href="tel:+905468445576" class="btn-cta">0546 844 55 76</a>
     </nav>
   </div>
 </header>
@@ -313,42 +308,37 @@ ${a.body}
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <div class="logo">
-          <img src="../img/logo.svg" alt="Sponsorlu Reklam logosu" width="38" height="38">
-          <span class="logo-text">Sponsorlu Reklam<small>web & google ads</small></span>
-        </div>
-        <p>Aydın merkezli, Türkiye geneline hizmet veren web tasarım ve Google Ads ajansıyız.</p>
+        <div class="logo"><img src="/img/logo.svg" alt="" width="38" height="38"><span class="logo-text">Sponsorlu Reklam<small>Google Ads ajansı</small></span></div>
+        <p>Aydın merkezli, Türkiye geneline çalışan Google Ads yönetimi, saldırı engelleme ve web tasarım ajansı.</p>
       </div>
-      <div>
-        <h3>Hizmetlerimiz</h3>
-        <ul>
-          <li><a href="../hizmetler/web-tasarim.html">Web Tasarım</a></li>
-          <li><a href="../hizmetler/google-ads.html">Google Ads Yönetimi</a></li>
-          <li><a href="../hizmetler/sahte-tiklama-engelleme.html">Sahte Tıklama Engelleme</a></li>
-          <li><a href="../paketler.html">Paketler</a></li>
-          <li><a href="../vaka-calismalari.html">Vaka Çalışmaları</a></li>
-          <li><a href="../referanslar.html">Referanslarımız</a></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Kurumsal</h3>
-        <ul>
-          <li><a href="../hakkimizda.html">Hakkımızda</a></li>
-          <li><a href="../blog.html">Blog</a></li>
-          <li><a href="../sss.html">SSS</a></li>
-          <li><a href="../rezervasyon.html">Online Rezervasyon</a></li>
-          <li><a href="../aylik-yonetim-sozlesmesi.html">Aylık Yönetim Sözleşmesi</a></li>
-          <li><a href="../iletisim.html">İletişim</a></li>
-        </ul>
-      </div>
-      <div>
-        <h3>İletişim</h3>
-        <ul>
-          <li><a href="tel:+905468445576">0546 844 55 76</a></li>
-          <li><a href="mailto:info@sponsorlureklam.com.tr">info@sponsorlureklam.com.tr</a></li>
-          <li>Mimar Sinan Mah. 2341 Sk. No:4, Efeler/Aydın</li>
-        </ul>
-      </div>
+      <div><h3>Google Ads</h3><ul>
+        <li><a href="/hizmetler/google-ads.html">Google Ads yönetimi</a></li>
+        <li><a href="/google-reklam-verme.html">Google reklam verme</a></li>
+        <li><a href="/sponsorlu-reklam-nedir.html">Sponsorlu reklam nedir?</a></li>
+        <li><a href="/blog/google-ads-butcesi-ne-kadar-olmali.html">Reklam bütçesi hesabı</a></li>
+        <li><a href="/blog/google-ads-hesabi-kurulumu.html">Hesap açma</a></li>
+      </ul></div>
+      <div><h3>Saldırı engelleme</h3><ul>
+        <li><a href="/hizmetler/sahte-tiklama-engelleme.html">Saldırı engelleme hizmeti</a></li>
+        <li><a href="/blog/sahte-tiklama-nasil-tespit-edilir.html">Sahte tıklama tespiti</a></li>
+        <li><a href="/blog/google-ads-gecersiz-tiklama-itiraz.html">Geçersiz tıklama itirazı</a></li>
+        <li><a href="/blog/anticlick-nedir.html">AntiClick nedir?</a></li>
+        <li><a href="/blog/huveyda-nedir.html">Hüveyda nedir?</a></li>
+      </ul></div>
+      <div><h3>Kurumsal</h3><ul>
+        <li><a href="/hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="/hizmetler/web-tasarim.html">Web tasarım</a></li>
+        <li><a href="/paketler.html">Paketler</a></li>
+        <li><a href="/sss.html">Sık sorulan sorular</a></li>
+        <li><a href="/rezervasyon.html">Görüşme randevusu</a></li>
+        <li><a href="/aylik-yonetim-sozlesmesi.html">Yönetim sözleşmesi</a></li>
+      </ul></div>
+      <div><h3>İletişim</h3><ul>
+        <li><a href="tel:+905468445576">0546 844 55 76</a></li>
+        <li><a href="mailto:info@sponsorlureklam.com.tr">info@sponsorlureklam.com.tr</a></li>
+        <li>Mimar Sinan Mah. 2341 Sk. No:4, Efeler / Aydın</li>
+        <li>Pazartesi-Cuma 09.00-18.00</li>
+      </ul></div>
     </div>
     <div class="footer-bottom">© <span id="year">2026</span> Sponsorlu Reklam. Tüm hakları saklıdır.</div>
   </div>
@@ -358,7 +348,7 @@ ${a.body}
   <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.8.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.3c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
 </a>
 
-<script src="../js/main.js" defer></script>
+<script src="/js/site.js" defer></script>
 </body>
 </html>
 `;

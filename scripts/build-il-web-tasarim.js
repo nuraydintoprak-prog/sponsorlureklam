@@ -234,18 +234,18 @@ const fonts = `@font-face{font-family:'Inter';font-style:normal;font-weight:400;
 @font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:optional;src:url(/fonts/inter-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
 @font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:optional;src:url(/fonts/inter-700-latin-ext.woff2) format('woff2');unicode-range:U+011E-011F, U+0130-0131, U+015E-015F;}
 @font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:optional;src:url(/fonts/inter-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
-@font-face{font-family:'Playfair Display';font-style:normal;font-weight:700;font-display:optional;src:url(/fonts/playfair-700-latin-ext.woff2) format('woff2');unicode-range:U+011E-011F, U+0130-0131, U+015E-015F;}
-@font-face{font-family:'Playfair Display';font-style:normal;font-weight:700;font-display:optional;src:url(/fonts/playfair-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}`;
+@font-face{font-family:Onest;font-style:normal;font-weight:700;font-display:optional;src:url(/fonts/playfair-700-latin-ext.woff2) format('woff2');unicode-range:U+011E-011F, U+0130-0131, U+015E-015F;}
+@font-face{font-family:Onest;font-style:normal;font-weight:700;font-display:optional;src:url(/fonts/playfair-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}`;
 
 const css = `
-:root{--navy:#0a2540;--navy-dark:#061a30;--navy-light:#1a3a5c;--gold:#c9a961;--gold-dark:#856221;--gray-50:#f8fafc;--gray-100:#f1f5f9;--gray-200:#e2e8f0;--gray-300:#cbd5e1;--gray-500:#64748b;--gray-700:#334155;--gray-900:#0f172a;--white:#ffffff;--success:#16a34a;--danger:#dc2626;--shadow-sm:0 1px 2px rgba(10,37,64,.06);--shadow:0 4px 12px rgba(10,37,64,.08);--shadow-lg:0 12px 32px rgba(10,37,64,.12);--radius:8px;--radius-lg:12px;--max:1200px;}
+:root{--navy:#10213a;--navy-dark:#061a30;--navy-light:#1f3a5f;--gold:#ffc233;--gold-dark:#8a5200;--gray-50:#f8fafc;--gray-100:#f1f5f9;--gray-200:#e2e8f0;--gray-300:#cbd5e1;--gray-500:#64748b;--gray-700:#334155;--gray-900:#0f172a;--white:#ffffff;--success:#16a34a;--danger:#dc2626;--shadow-sm:0 1px 2px rgba(10,37,64,.06);--shadow:0 4px 12px rgba(10,37,64,.08);--shadow-lg:0 12px 32px rgba(10,37,64,.12);--radius:8px;--radius-lg:12px;--max:1200px;}
 *{box-sizing:border-box;margin:0;padding:0;}
 html{scroll-behavior:smooth;}
 body{font-family:"Inter","Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.65;color:var(--gray-700);background:var(--white);-webkit-font-smoothing:antialiased;}
 img{max-width:100%;height:auto;display:block;}
 a{color:var(--navy);text-decoration:none;transition:color .2s ease;}
 a:hover{color:var(--gold-dark);}
-h1,h2,h3,h4{font-family:"Playfair Display","Georgia",serif;color:var(--navy);line-height:1.25;font-weight:700;letter-spacing:-.01em;}
+h1,h2,h3,h4{font-family:"Onest","Georgia",serif;color:var(--navy);line-height:1.25;font-weight:700;letter-spacing:-.01em;}
 h1{font-size:clamp(2rem,4vw,3rem);margin-bottom:1rem;}
 h2{font-size:clamp(1.6rem,3vw,2.25rem);margin-bottom:.85rem;}
 h3{font-size:1.35rem;margin-bottom:.75rem;}
@@ -257,7 +257,7 @@ li{margin-bottom:.35rem;}
 .site-header{background:var(--white);border-bottom:1px solid var(--gray-200);position:sticky;top:0;z-index:100;box-shadow:var(--shadow-sm);}
 .header-inner{display:flex;align-items:center;justify-content:space-between;padding:.75rem 1.25rem;max-width:var(--max);margin:0 auto;gap:1rem;}
 .logo{display:flex;align-items:center;gap:.6rem;}
-.logo-text{font-family:"Playfair Display",Georgia,serif;font-weight:700;color:var(--navy);font-size:1.15rem;line-height:1;}
+.logo-text{font-family:"Onest",Georgia,serif;font-weight:700;color:var(--navy);font-size:1.15rem;line-height:1;}
 .logo-text small{display:block;font-family:"Inter",sans-serif;font-size:.65rem;font-weight:500;color:var(--gold-dark);letter-spacing:.15em;text-transform:uppercase;margin-top:4px;}
 .nav{display:flex;align-items:center;gap:.25rem;}
 .nav a{padding:.5rem .85rem;color:var(--gray-700);font-weight:500;font-size:.95rem;border-radius:6px;transition:all .2s ease;}
@@ -353,10 +353,10 @@ function buildPage(il) {
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${il.ad} Web Tasarım Firması | SEO Uyumlu Kurumsal Site | Sponsorlu Reklam</title>
 <meta name="description" content="${il.ad} web tasarım firması arıyorsanız doğru yerdesiniz. SEO uyumlu, mobil uyumlu, hızlı kurumsal web sitesi tasarımı. Domain ve hosting 1 yıl dahil. ${il.tamlama2} işletmelere özel çözümler.">
-<meta name="keywords" content="${il.slug} web tasarım, ${il.slug} web tasarım firması, ${il.slug} kurumsal web sitesi, ${il.slug} web sitesi yapımı, web tasarım ${il.slug}">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#0a2540">
+<meta name="theme-color" content="#10213a">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/onest-latin.woff2" crossorigin>
 <link rel="canonical" href="https://sponsorlureklam.com.tr/web-tasarim/${il.slug}.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="${il.ad} Web Tasarım Firması | SEO Uyumlu Kurumsal Site | Sponsorlu Reklam">
@@ -370,9 +370,6 @@ function buildPage(il) {
 <link rel="icon" type="image/svg+xml" href="../img/logo.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png">
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
-<link rel="preload" as="font" type="font/woff2" href="/fonts/inter-400-latin.woff2" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="/fonts/playfair-700-latin.woff2" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="/fonts/playfair-700-latin-ext.woff2" crossorigin>
 <style id="main-css">
 ${fonts}
 ${css}
@@ -427,22 +424,20 @@ ${css}
 
 <header class="site-header">
   <div class="header-inner">
-    <a href="../index.html" class="logo" aria-label="Sponsorlu Reklam">
-      <img src="../img/logo.svg" alt="Sponsorlu Reklam logosu" width="38" height="38">
-      <span class="logo-text">Sponsorlu Reklam<small>web & google ads</small></span>
+    <a href="/" class="logo" aria-label="Sponsorlu Reklam ana sayfa">
+      <img src="/img/logo.svg" alt="" width="38" height="38">
+      <span class="logo-text">Sponsorlu Reklam<small>Google Ads ajansı</small></span>
     </a>
-    <button class="nav-toggle" aria-label="Menüyü aç/kapat"><span></span><span></span><span></span></button>
+    <button class="nav-toggle" aria-label="Menüyü aç veya kapat"><span></span><span></span><span></span></button>
     <nav class="nav" aria-label="Ana menü">
-      <a href="../index.html">Anasayfa</a>
-      <a href="../hakkimizda.html">Hakkımızda</a>
-      <a href="../hizmetler.html" class="active">Hizmetler</a>
-      <a href="../paketler.html">Paketler</a>
-      <a href="../vaka-calismalari.html">Vakalar</a>
-      <a href="../referanslar.html">Referanslar</a>
-      <a href="../blog.html">Blog</a>
-      <a href="../sss.html">SSS</a>
-      <a href="../rezervasyon.html">Rezervasyon</a>
-      <a href="../iletisim.html" class="btn-cta">İletişim</a>
+      <a href="/hizmetler/google-ads.html">Google Ads yönetimi</a>
+      <a href="/hizmetler/sahte-tiklama-engelleme.html">Saldırı engelleme</a>
+      <a href="/hizmetler/web-tasarim.html">Web tasarım</a>
+      <a href="/paketler.html">Paketler</a>
+      <a href="/referanslar.html">Referanslar</a>
+      <a href="/blog.html">Rehberler</a>
+      <a href="/iletisim.html">İletişim</a>
+      <a href="tel:+905468445576" class="btn-cta">0546 844 55 76</a>
     </nav>
   </div>
 </header>
@@ -609,42 +604,37 @@ ${css}
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <div class="logo">
-          <img src="../img/logo.svg" alt="Sponsorlu Reklam logosu" width="38" height="38">
-          <span class="logo-text">Sponsorlu Reklam<small>web & google ads</small></span>
-        </div>
-        <p>Aydın merkezli, Türkiye geneline hizmet veren web tasarım ve Google Ads ajansıyız. İşletmenize gerçek müşteri getiren çözümler üretiyoruz.</p>
+        <div class="logo"><img src="/img/logo.svg" alt="" width="38" height="38"><span class="logo-text">Sponsorlu Reklam<small>Google Ads ajansı</small></span></div>
+        <p>Aydın merkezli, Türkiye geneline çalışan Google Ads yönetimi, saldırı engelleme ve web tasarım ajansı.</p>
       </div>
-      <div>
-        <h3>Hizmetlerimiz</h3>
-        <ul>
-          <li><a href="../hizmetler/web-tasarim.html">Web Tasarım</a></li>
-          <li><a href="../hizmetler/google-ads.html">Google Ads Yönetimi</a></li>
-          <li><a href="../hizmetler/sahte-tiklama-engelleme.html">Sahte Tıklama Engelleme</a></li>
-          <li><a href="../paketler.html">Paketler</a></li>
-          <li><a href="../vaka-calismalari.html">Vaka Çalışmaları</a></li>
-          <li><a href="../referanslar.html">Referanslarımız</a></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Kurumsal</h3>
-        <ul>
-          <li><a href="../hakkimizda.html">Hakkımızda</a></li>
-          <li><a href="../blog.html">Blog</a></li>
-          <li><a href="../sss.html">SSS</a></li>
-          <li><a href="../rezervasyon.html">Online Rezervasyon</a></li>
-          <li><a href="../aylik-yonetim-sozlesmesi.html">Aylık Yönetim Sözleşmesi</a></li>
-          <li><a href="../iletisim.html">İletişim</a></li>
-        </ul>
-      </div>
-      <div>
-        <h3>İletişim</h3>
-        <ul>
-          <li><a href="tel:+905468445576">0546 844 55 76</a></li>
-          <li><a href="mailto:info@sponsorlureklam.com.tr">info@sponsorlureklam.com.tr</a></li>
-          <li>Mimar Sinan Mah. 2341 Sk. No:4, Efeler/Aydın</li>
-        </ul>
-      </div>
+      <div><h3>Google Ads</h3><ul>
+        <li><a href="/hizmetler/google-ads.html">Google Ads yönetimi</a></li>
+        <li><a href="/google-reklam-verme.html">Google reklam verme</a></li>
+        <li><a href="/sponsorlu-reklam-nedir.html">Sponsorlu reklam nedir?</a></li>
+        <li><a href="/blog/google-ads-butcesi-ne-kadar-olmali.html">Reklam bütçesi hesabı</a></li>
+        <li><a href="/blog/google-ads-hesabi-kurulumu.html">Hesap açma</a></li>
+      </ul></div>
+      <div><h3>Saldırı engelleme</h3><ul>
+        <li><a href="/hizmetler/sahte-tiklama-engelleme.html">Saldırı engelleme hizmeti</a></li>
+        <li><a href="/blog/sahte-tiklama-nasil-tespit-edilir.html">Sahte tıklama tespiti</a></li>
+        <li><a href="/blog/google-ads-gecersiz-tiklama-itiraz.html">Geçersiz tıklama itirazı</a></li>
+        <li><a href="/blog/anticlick-nedir.html">AntiClick nedir?</a></li>
+        <li><a href="/blog/huveyda-nedir.html">Hüveyda nedir?</a></li>
+      </ul></div>
+      <div><h3>Kurumsal</h3><ul>
+        <li><a href="/hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="/hizmetler/web-tasarim.html">Web tasarım</a></li>
+        <li><a href="/paketler.html">Paketler</a></li>
+        <li><a href="/sss.html">Sık sorulan sorular</a></li>
+        <li><a href="/rezervasyon.html">Görüşme randevusu</a></li>
+        <li><a href="/aylik-yonetim-sozlesmesi.html">Yönetim sözleşmesi</a></li>
+      </ul></div>
+      <div><h3>İletişim</h3><ul>
+        <li><a href="tel:+905468445576">0546 844 55 76</a></li>
+        <li><a href="mailto:info@sponsorlureklam.com.tr">info@sponsorlureklam.com.tr</a></li>
+        <li>Mimar Sinan Mah. 2341 Sk. No:4, Efeler / Aydın</li>
+        <li>Pazartesi-Cuma 09.00-18.00</li>
+      </ul></div>
     </div>
     <div class="footer-bottom">© <span id="year">2026</span> Sponsorlu Reklam. Tüm hakları saklıdır.</div>
   </div>
@@ -654,7 +644,7 @@ ${css}
   <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.8.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.3c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
 </a>
 
-<script src="../js/main.js" defer></script>
+<script src="/js/site.js" defer></script>
 </body>
 </html>`;
 }
