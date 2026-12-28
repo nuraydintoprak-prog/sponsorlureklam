@@ -79,6 +79,7 @@ def sss_html(k):
     return '<div class="sss">' + "".join(f"<details><summary>{html.escape(q, False)}</summary><p>{html.escape(a, False)}</p></details>" for q, a in SSS[k]) + "</div>"
 def icerik(ad, k):
     s = rd(f"scripts/yenileme/icerik/{ad}.html")
+    s = s.replace("{{sitesayisi}}", str(sum(len(v) for v in json.loads(rd("scripts/yenileme/referanslar.json")).values())))
     s = re.sub(r"\{\{kisa\|(.*?)\}\}", lambda m: f'<div class="kisa"><strong class="b">Kısa yanıt</strong><p>{m[1]}</p></div>', s, flags=re.S)
     s = re.sub(r"\{\{cta\|(.*?)\|(.*?)\}\}", lambda m: cta(m[1], m[2]), s, flags=re.S)
     return s.replace("{{sss}}", sss_html(k)).strip()
@@ -201,6 +202,14 @@ def temizle(f, s):
     if f == "sss.html": s = s.replace("Biz IP engelleme ve yapay zeka destekli kitle engelleme ile sahte tıklamaların %70-90'ını yakalıyoruz.", "Tıkları cihaz, saat ve davranışa göre inceliyor, tekrar edenleri hariç tutuyor ve gerekirse Google'a inceleme başvurusu hazırlıyoruz. Bütün sahte tıkları yakalama sözü vermiyoruz.")
     s = s.replace('font-family="Inter, sans-serif"', 'font-family="Onest, sans-serif"')
     if f.startswith("web-tasarim/"): s = s.replace('viewBox="0 0 720 270"', 'viewBox="0 0 830 270"')
+    if f == "referanslar.html":
+        R = json.loads(rd("scripts/yenileme/referanslar.json")); n = sum(len(v) for v in R.values())
+        s = re.sub(r"<!--siteler-->.*?<!--/siteler-->\n?", "", s, flags=re.S)
+        gr = "".join(f'<h3>{k} <span class="say">{len(v)} site</span></h3><ul class="siteler">' + "".join(f'<li><a href="https://{d}/" rel="noopener">{html.escape(t)}<span>{d}</span></a></li>' for t, d in v) + "</ul>" for k, v in R.items())
+        blok = f'<!--siteler--><section class="section section-alt"><div class="container"><div class="section-header"><h2>Çalıştığımız ve yayında olan {n} site</h2><p>Bağlantıya dokunup siteyi kendiniz gezebilirsiniz. Listeyi {TODAY_TR} tarihinde tek tek açarak kontrol ettik.</p></div>{gr}</div></section><!--/siteler-->\n'
+        i = s.index('<section class="section section-alt">'); s = s[:i] + blok + s[i:]
+        s = s.replace("Bu sayfada uydurma logo duvarı yok. Kimsenin adını izinsiz kullanmıyoruz. Burada gördüğünüz her referans, bizimle gerçekten çalışmış ve sitesinin bağlantısını paylaşmamıza onay vermiş bir işletme.", "Bu sayfada uydurma logo duvarı yok. Burada gördüğünüz siteler, birlikte çalıştığımız ve şu an yayında olan siteler.")
+        s = re.sub(r"<title>.*?</title>", f"<title>Referanslarımız: Çalıştığımız {n} Web Sitesi | Sponsorlu Reklam</title>", s, count=1, flags=re.S)
     if f == "iletisim.html": s = s.replace(' style="grid-template-columns: 1fr 1.3fr; gap: 3rem;"', ' style="align-items:start"')
     return s
 def ortak(s):
@@ -258,7 +267,7 @@ for eski, yeni in Y.items():
 wr("scripts/yenileme/yonlendirmeler.csv", "".join(f"{SITE}/{re.sub('index.html$', '', k)},{SITE}{v},301\n" for k, v in Y.items()))
 
 # ---- 5) Site haritası, llms.txt, robots.txt
-sm = rd("sitemap.xml"); degisen = {"/", "/blog.html"} | {"/" + y for y in YENI if y != "index.html"} | {f"/blog/{k}.html" for k in KISA}
+sm = rd("sitemap.xml"); degisen = {"/", "/blog.html", "/referanslar.html"} | {"/" + y for y in YENI if y != "index.html"} | {f"/blog/{k}.html" for k in KISA}
 for y in sorted(degisen):
     u = SITE + y
     if f"<loc>{u}</loc>" in sm: sm = re.sub(rf"(<loc>{re.escape(u)}</loc>\s*<lastmod>)[^<]+", rf"\g<1>{TODAY}", sm)
