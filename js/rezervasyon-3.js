@@ -6,6 +6,7 @@
   var api = location.hostname === 'localhost' ? 'http://localhost:3100/api/rezervasyon' : form.getAttribute('data-api');
   var $ = function (id) { return document.getElementById(id); };
   var seciliGun = '';
+  var takvimHatasi = false;
   var TEL = '0546 844 55 76';
 
   function secili(ad) {
@@ -51,6 +52,7 @@
       takvimiKur(v);
       if (!seciliGun) $('gunDurum').textContent = '';
     }).catch(function () {
+      takvimHatasi = true;
       $('gunDurum').textContent = 'Takvim şu an açılamadı. Rezervasyon için bizi arayın: ' + TEL;
     });
   }
@@ -59,11 +61,13 @@
     r.addEventListener('change', function () {
       $('siteYok').hidden = r.value !== 'yok';
       $('siteVar').hidden = r.value !== 'var';
-      if (r.value === 'var' && !$('gunler').children.length) takvimiGetir();
+      if (r.value === 'var' && !$('gunler').children.length && takvimHatasi) takvimiGetir();
     });
   });
   var istenen = new URLSearchParams(location.search).get('paket');
   form.querySelectorAll('input[name="paket"]').forEach(function (r) { if (r.value === istenen) r.checked = true; });
+
+  takvimiGetir(); // seçim beklenmeden yüklenir
 
   function hata(metin, odak) {
     $('rezHata').textContent = metin;

@@ -189,7 +189,7 @@ wr("rezervasyon.html", head("Google Ads Rezervasyonu: Paket ve Gün Seçin | Spo
 """ + icerik("rezervasyon", "rezervasyon") + """
 </div></section>
 <section class="section section-alt"><div class="container"><div class="section-header"><h2>Sık sorulanlar</h2></div>
-""" + sss_html("rezervasyon") + "\n</div></section>\n</main>\n" + SON.replace('<script src="/js/site.js" defer></script>', '<script src="/js/site.js" defer></script>\n<script src="/js/rezervasyon-2.js" defer></script>'))
+""" + sss_html("rezervasyon") + "\n</div></section>\n</main>\n" + SON.replace('<script src="/js/site.js" defer></script>', '<script src="/js/site.js" defer></script>\n<script src="/js/rezervasyon-3.js" defer></script>'))
 YENI = {"rezervasyon.html", "index.html", "hizmetler/google-ads.html", "hizmetler/sahte-tiklama-engelleme.html", "sponsorlu-reklam-nedir.html", "blog/anticlick-nedir.html", "blog/huveyda-nedir.html"}
 
 # ---- 2) Eski sayfalar: ortak üst/alt bölüm, yazı tipi, yan alan, kısa yanıt
