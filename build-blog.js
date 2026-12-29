@@ -280,7 +280,7 @@ function articleHtml(a) {
 
 <section class="page-hero">
   <div class="container">
-    <div class="breadcrumb"><a href="../index.html">Anasayfa</a> / <a href="../blog.html">Blog</a> / ${a.crumb}</div>
+    <div class="breadcrumb"><a href="/">Anasayfa</a> / <a href="../blog.html">Blog</a> / ${a.crumb}</div>
     <h1>${a.h1}</h1>
     <p>${a.lead}</p>
   </div>

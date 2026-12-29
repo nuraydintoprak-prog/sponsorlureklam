@@ -445,7 +445,7 @@ ${css}
 <section class="page-hero">
   <div class="container">
     <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="../index.html">Anasayfa</a> / <a href="../hizmetler/web-tasarim.html">Web Tasarım</a> / ${il.ad}
+      <a href="/">Anasayfa</a> / <a href="../hizmetler/web-tasarim.html">Web Tasarım</a> / ${il.ad}
     </nav>
     <span class="hero-bar"></span>
     <h1>${il.ad} Web Tasarım Firması</h1>

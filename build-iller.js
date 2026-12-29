@@ -273,7 +273,7 @@ ${faqLd}
 
 <section class="page-hero">
   <div class="container">
-    <div class="breadcrumb"><a href="../index.html">Anasayfa</a> / <a href="${s.mainPage}">${esc(s.label)}</a> / ${esc(c.name)}</div>
+    <div class="breadcrumb"><a href="/">Anasayfa</a> / <a href="${s.mainPage}">${esc(s.label)}</a> / ${esc(c.name)}</div>
     <h1>${esc(s.h1(c))}</h1>
     <p>${esc(s.lead(c))}</p>
   </div>

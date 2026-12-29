@@ -7,9 +7,6 @@ Disallow: /cgi-bin/
 Disallow: /tmp/
 Disallow: /private/
 Disallow: /*.json$
-Disallow: /*?*utm_
-Disallow: /*?*fbclid
-Disallow: /*?*gclid
 
 # ─────────────────────────────────────────────────────────────
 # Yapay Zeka Tarayıcıları — GEO (Generative Engine Optimization)
