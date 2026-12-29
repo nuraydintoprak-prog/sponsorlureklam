@@ -76,6 +76,12 @@ Aydın merkezliyiz; aşağıdaki illerde hem web tasarım hem Google Ads için a
 
 ## Blog (rehber yazılar)
 
+- [ChatGPT, Gemini ve Claude karşılaştırması: işletmeniz hangisini seçmeli?](https://sponsorlureklam.com.tr/blog/chatgpt-gemini-claude-karsilastirma.html)
+- [ChatGPT incelemesi: reklam veren işletme için ne işe yarar?](https://sponsorlureklam.com.tr/blog/chatgpt-incelemesi-reklamverenler-icin.html)
+- [Gemini incelemesi: Google Ads kullanan işletme için ne yapar?](https://sponsorlureklam.com.tr/blog/gemini-incelemesi-google-ads-yapay-zeka.html)
+- [Claude incelemesi: Google Ads kullanan işletmeye ne sağlar?](https://sponsorlureklam.com.tr/blog/claude-incelemesi-reklamverenler-icin.html)
+- [ChatGPT'de reklam verme: nasıl çalışır, Türkiye'de açık mı?](https://sponsorlureklam.com.tr/blog/chatgpt-reklam-verme.html)
+- [GEO nedir? ChatGPT, Gemini ve AI Bakışı yanıtlarında görünme rehberi](https://sponsorlureklam.com.tr/blog/yapay-zeka-aramalarinda-gorunmek-geo-rehberi.html)
 - [Google Ads Talep Yaratma (Demand Gen) Kampanyası Nedir?](https://sponsorlureklam.com.tr/blog/google-ads-talep-yaratma-kampanyasi.html)
 - [Google Ads Anahtar Kelime Planlayıcı Nasıl Kullanılır?](https://sponsorlureklam.com.tr/blog/google-ads-anahtar-kelime-planlayici.html)
 - [Google Ads Hesap Denetimi: Adım Adım Kontrol Listesi](https://sponsorlureklam.com.tr/blog/google-ads-hesap-denetimi-kontrol-listesi.html)
