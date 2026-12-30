@@ -76,6 +76,7 @@ Aydın merkezliyiz; aşağıdaki illerde hem web tasarım hem Google Ads için a
 
 ## Blog (rehber yazılar)
 
+- [Perplexity incelemesi: reklam veren işletme için ne işe yarar?](https://sponsorlureklam.com.tr/blog/perplexity-incelemesi-reklamverenler-icin.html)
 - [ChatGPT, Gemini ve Claude karşılaştırması: işletmeniz hangisini seçmeli?](https://sponsorlureklam.com.tr/blog/chatgpt-gemini-claude-karsilastirma.html)
 - [ChatGPT incelemesi: reklam veren işletme için ne işe yarar?](https://sponsorlureklam.com.tr/blog/chatgpt-incelemesi-reklamverenler-icin.html)
 - [Gemini incelemesi: Google Ads kullanan işletme için ne yapar?](https://sponsorlureklam.com.tr/blog/gemini-incelemesi-google-ads-yapay-zeka.html)
