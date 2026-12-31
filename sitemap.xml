@@ -39,7 +39,7 @@
   </url>
   <url>
     <loc>https://sponsorlureklam.com.tr/hizmetler/google-ads.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -153,6 +153,12 @@
     <priority>0.8</priority>
   </url>
 
+  <url>
+    <loc>https://sponsorlureklam.com.tr/blog/yapay-zeka-ile-reklam-metni-yazma.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://sponsorlureklam.com.tr/blog/google-ai-modu-nedir-isletme-rehberi.html</loc>
     <lastmod>2026-12-30</lastmod>
