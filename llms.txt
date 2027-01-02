@@ -76,6 +76,7 @@ Aydın merkezliyiz; aşağıdaki illerde hem web tasarım hem Google Ads için a
 
 ## Blog (rehber yazılar)
 
+- [Google Ads reklamım neden görünmüyor?](https://sponsorlureklam.com.tr/blog/google-ads-reklamim-neden-gorunmuyor.html)
 - [Yapay zekâ ile arama terimlerinden negatif kelime nasıl bulunur?](https://sponsorlureklam.com.tr/blog/yapay-zeka-ile-negatif-kelime-bulma.html)
 - [Yapay zekâ ile Google Ads reklam metni nasıl yazılır?](https://sponsorlureklam.com.tr/blog/yapay-zeka-ile-reklam-metni-yazma.html)
 - [Google AI Modu nedir? İşletme ve reklamveren için rehber](https://sponsorlureklam.com.tr/blog/google-ai-modu-nedir-isletme-rehberi.html)
